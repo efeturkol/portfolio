@@ -148,7 +148,7 @@ export const content: Record<Lang, SiteContent> = {
       label: "02 — Deneyim",
       entries: [
         {
-          year: "Temmuz 2026 — Devam ediyor",
+          year: "Temmuz - Ağustos 2026",
           title: "Yeşilyurt Belediyesi — Yazılım Stajyeri",
           description:
             "Malatya Yeşilyurt Belediyesi Bilgi İşlem Müdürlüğü'nde yazılım stajyeri olarak yer alıyorum. Backend geliştirme ve sistem entegrasyonu üzerine çalışıyorum.",
@@ -344,7 +344,7 @@ export const content: Record<Lang, SiteContent> = {
       label: "02 — Experience",
       entries: [
         {
-          year: "July 2026 — Present",
+          year: "July - August 2026",
           title: "Yeşilyurt Municipality — Software Intern",
           description:
             "Working as a software intern in the IT Department of Yeşilyurt Municipality (Malatya). Focusing on backend development and system integration.",
