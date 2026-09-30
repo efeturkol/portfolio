@@ -90,7 +90,7 @@ export const content: Record<Lang, SiteContent> = {
     meta: {
       title: "Mahmut Efe Türkol — Jr. Backend Developer | AI & LLM Integration",
       description:
-        "İnönü Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Backend geliştirme ve AI/LLM sistemleri üzerine çalışıyorum.",
+        "Marmara Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Backend geliştirme ve AI/LLM sistemleri üzerine çalışıyorum.",
       keywords: [
         "Mahmut Efe Türkol",
         "Backend Developer",
@@ -123,7 +123,7 @@ export const content: Record<Lang, SiteContent> = {
       id: "ana-sayfa",
       status: "Staj & İş Tekliflerine Açığım",
       role: "Jr. Backend Developer · AI & LLM Integration",
-      bio: "İnönü Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Backend geliştirme ve AI/LLM sistemleri üzerine çalışıyorum.",
+      bio: "Marmara Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Backend geliştirme ve AI/LLM sistemleri üzerine çalışıyorum.",
       cvHref: "/cv.pdf",
       cvLabel: "CV İndir",
       projectsLabel: "Projelerimi Gör",
@@ -141,12 +141,18 @@ export const content: Record<Lang, SiteContent> = {
       id: "hakkimda",
       label: "01 — Hakkımda",
       lines: ["Backend geliştirme ve", "AI/LLM sistemleri üzerine", "çalışıyorum."],
-      body: "İnönü Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Backend geliştirme ve AI/LLM sistemleri üzerine çalışıyorum. Üniversite boyunca IEEE ve Google Developer Student Clubs topluluklarının yönetiminde aktif olarak rol aldım, bu süreçte liderlik deneyimi kazandım. Kurumsal yazılım geliştirme ve bulut teknolojileri alanında kendimi sürekli geliştirmeye devam ediyor, yeni teknolojilere açık bir şekilde ilerliyorum. ",
+      body: "Marmara Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Backend geliştirme ve AI/LLM sistemleri üzerine çalışıyorum. Üniversite boyunca IEEE ve Google Developer Student Clubs topluluklarının yönetiminde aktif olarak rol aldım, bu süreçte liderlik deneyimi kazandım. Kurumsal yazılım geliştirme ve bulut teknolojileri alanında kendimi sürekli geliştirmeye devam ediyor, yeni teknolojilere açık bir şekilde ilerliyorum. ",
     },
     timeline: {
       id: "deneyim",
       label: "02 — Deneyim",
       entries: [
+        {
+          year: "Eylül 2026 - Devam Ediyor",
+          title: "FINRIX - Yazılım Stajyeri",
+          description:
+            "FINRIX'te yazılım stajyeri olarak yer alıyorum.",
+        },
         {
           year: "Temmuz - Ağustos 2026",
           title: "Yeşilyurt Belediyesi — Yazılım Stajyeri",
@@ -286,7 +292,7 @@ export const content: Record<Lang, SiteContent> = {
     meta: {
       title: "Mahmut Efe Türkol — Jr. Backend Developer | AI & LLM Integration",
       description:
-        "4th-year Computer Engineering student at İnönü University. Working on backend development and AI/LLM systems.",
+        "4th-year Computer Engineering student at Marmara University. Working on backend development and AI/LLM systems.",
       keywords: [
         "Mahmut Efe Türkol",
         "Backend Developer",
@@ -319,7 +325,7 @@ export const content: Record<Lang, SiteContent> = {
       id: "home",
       status: "Open to Internship & Job Offers",
       role: "Jr. Backend Developer · AI & LLM Integration",
-      bio: "4th-year Computer Engineering student at İnönü University. I work on backend development and AI/LLM systems.",
+      bio: "4th-year Computer Engineering student at Marmara University. I work on backend development and AI/LLM systems.",
       cvHref: "/cv-en.pdf",
       cvLabel: "Download CV",
       projectsLabel: "View My Projects",
@@ -337,12 +343,18 @@ export const content: Record<Lang, SiteContent> = {
       id: "about",
       label: "01 — About",
       lines: ["I work on backend", "development and", "AI/LLM systems."],
-      body: "I'm a 4th-year Computer Engineering student at İnönü University, working on backend development and AI/LLM systems. Throughout university, I took an active role in leading the IEEE and Google Developer Student Clubs communities, gaining hands-on leadership experience along the way. I keep growing in enterprise software development and cloud technologies, staying open to new tools and technologies.",
+      body: "I'm a 4th-year Computer Engineering student at Marmara University, working on backend development and AI/LLM systems. Throughout university, I took an active role in leading the IEEE and Google Developer Student Clubs communities, gaining hands-on leadership experience along the way. I keep growing in enterprise software development and cloud technologies, staying open to new tools and technologies.",
     },
     timeline: {
       id: "experience",
       label: "02 — Experience",
       entries: [
+        {
+          year: "September 2026 - Present",
+          title: "FINRIX — Software Intern",
+          description:
+            "Working as a software intern in the FINRIX.",
+        },
         {
           year: "July - August 2026",
           title: "Yeşilyurt Municipality — Software Intern",
