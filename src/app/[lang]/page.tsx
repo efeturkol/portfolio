@@ -42,7 +42,7 @@ export default async function Home({
 
       <header className="nav px" id="nav">
         <nav className="nav-l" aria-label={lang === "tr" ? "Bölümler" : "Sections"}>
-          {t.nav.links.map((l) => (
+          {t.nav.links.filter((l) => [`#${t.projects.id}`, `#${t.websites.id}`].includes(l.href)).map((l) => (
             <a className="chip" href={l.href} key={l.href}>
               {l.label}
             </a>
@@ -67,12 +67,12 @@ export default async function Home({
         <section className="hero px" id={t.hero.id}>
           <div className="loop l1" aria-hidden="true">
             <svg viewBox="0 0 300 420">
-              <path pathLength={1} d="M40 400 C 10 260, 260 300, 230 170 C 205 60, 60 80, 90 170 C 120 260, 280 210, 280 40" />
+              <path d="M40 400 C 10 260, 260 300, 230 170 C 205 60, 60 80, 90 170 C 120 260, 280 210, 280 40" />
             </svg>
           </div>
           <div className="loop l2" aria-hidden="true">
             <svg viewBox="0 0 300 420">
-              <path pathLength={1} d="M30 20 C 20 160, 250 120, 240 240 C 230 350, 70 330, 100 250 C 130 170, 290 260, 270 410" />
+              <path d="M30 20 C 20 160, 250 120, 240 240 C 230 350, 70 330, 100 250 C 130 170, 290 260, 270 410" />
             </svg>
           </div>
           <h1 className="headline" aria-label="Mahmut Efe Türkol" lang="tr">

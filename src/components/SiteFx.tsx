@@ -492,7 +492,12 @@ export default function SiteFx({ lang, projects, labels }: Props) {
       }
       ctx.add(() => {
         gsap.from(".headline .ln > span", { yPercent: 110, duration: 1.1, ease: "expo.out", stagger: 0.09 });
-        gsap.fromTo(".loop path", { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 2, ease: "power2.inOut", delay: 0.2 });
+        // kıvrımlar gerçek uzunluklarıyla çizilir (pathLength'e güvenmeyen tarayıcılarda nokta gibi takılmasın)
+        document.querySelectorAll<SVGPathElement>(".loop path").forEach((p) => {
+          const L = p.getTotalLength();
+          // boşluk çizgiden uzun: başta yuvarlak uç bile görünmez
+          gsap.fromTo(p, { strokeDasharray: `${L} ${L + 40}`, strokeDashoffset: L + 20 }, { strokeDashoffset: 0, duration: 1.8, ease: "power2.inOut" });
+        });
         // iki kıvrım da yavaşça süzülür
         gsap.to(".loop.l1", { y: -30, rotate: 6, duration: 5, yoyo: true, repeat: -1, ease: "sine.inOut" });
         gsap.to(".loop.l2", { y: 26, rotate: -7, duration: 6, yoyo: true, repeat: -1, ease: "sine.inOut", delay: 0.6 });
@@ -518,7 +523,7 @@ export default function SiteFx({ lang, projects, labels }: Props) {
         if (done) return;
         done = true;
         intro.classList.add("lift");
-        introT2 = window.setTimeout(startSite, 350);
+        introT2 = window.setTimeout(startSite, 120);
       };
       const sig = [...intro.querySelectorAll<HTMLElement>(".sig")].find((el) => el.offsetParent !== null);
       const anim = sig?.getAnimations?.()[0];
