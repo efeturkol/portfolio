@@ -166,6 +166,12 @@ export const content: Record<Lang, SiteContent> = {
       entries: [
         {
           year: "Eylül 2026 - Devam Ediyor",
+          title: "Marmara Üniversitesi — Özel Öğrenci",
+          description:
+            "Eylül 2026'dan itibaren özel öğrencilik kapsamında Bilgisayar Mühendisliği eğitimime Marmara Üniversitesi'nde devam ediyorum.",
+        },
+        {
+          year: "Eylül 2026 - Devam Ediyor",
           title: "FINRIX - Yazılım Stajyeri",
           description:
             "FINRIX'te yazılım stajyeri olarak yer alıyorum.",
@@ -279,7 +285,7 @@ export const content: Record<Lang, SiteContent> = {
       id: "web-siteleri",
       label: "04 — Web Siteleri",
       heading: "Web Siteleri",
-      lead: "Web sitelerini freelance olarak da yapıyorum. İşletmeniz, kliniğiniz ya da kişisel markanız için hızlı açılan, telefonda kusursuz görünen ve Google'da bulunabilen bir site mi istiyorsunuz? Tasarımdan yayına kadar her adımı üstleniyor, uygun fiyatlarla çalışıyorum. Bana ulaşın, sitenizi birlikte planlayalım.",
+      lead: "İşletmeler, klinikler ve kişisel markalar için freelance olarak web siteleri tasarlayıp geliştiriyorum. Hızlı açılan, telefonda kusursuz görünen ve Google'da bulunabilen bir site mi istiyorsunuz? Tasarımdan yayına kadar her adımı üstleniyor, uygun fiyatlarla çalışıyorum. Bana ulaşın, sitenizi birlikte planlayalım.",
       cta: "Teklif iste",
       mailSubject: "Web sitesi için teklif",
       open: "Siteyi aç",
@@ -408,6 +414,12 @@ export const content: Record<Lang, SiteContent> = {
       entries: [
         {
           year: "September 2026 - Present",
+          title: "Marmara University — Special Student",
+          description:
+            "Since September 2026, I have been continuing my Computer Engineering studies at Marmara University as a special student.",
+        },
+        {
+          year: "September 2026 - Present",
           title: "FINRIX — Software Intern",
           description:
             "Working as a software intern in the FINRIX.",
@@ -522,7 +534,7 @@ export const content: Record<Lang, SiteContent> = {
       id: "websites",
       label: "04 — Websites",
       heading: "Websites",
-      lead: "I also build websites as a freelancer. Need a site for your business, clinic or personal brand that loads fast, looks great on phones and can be found on Google? I handle every step from design to launch, at affordable prices. Get in touch and let's plan your site together.",
+      lead: "I design and build websites for businesses, clinics and personal brands as a freelancer. Looking for a site that loads fast, looks flawless on phones and can be found on Google? I handle every step from design to launch, at affordable prices. Get in touch and let's plan your site together.",
       cta: "Request a quote",
       mailSubject: "Website quote request",
       open: "Visit site",

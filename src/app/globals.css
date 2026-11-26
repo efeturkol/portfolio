@@ -34,7 +34,6 @@ html.lenis, html.lenis body { height: auto; }
 .lenis.lenis-stopped { overflow: hidden; }
 
 /* ============ İMZA GİRİŞ ============ */
-@property --rev { syntax: "<percentage>"; inherits: false; initial-value: 0%; }
 #intro {
   position: fixed; inset: 0; z-index: 95; background: var(--wine); color: var(--pink);
   display: grid; place-items: center;
@@ -47,15 +46,22 @@ html:not(.js) #intro { display: none; }
   display: inline-block; width: max-content; max-width: none;
   font-family: var(--f-sig); font-size: clamp(2.2rem, 11vw, 6rem); line-height: 1; white-space: nowrap;
   padding: 0.25em 0.55em 0.4em 0.45em;
-  -webkit-mask-image: linear-gradient(90deg, #000 calc(var(--rev) - 3%), transparent var(--rev));
-  mask-image: linear-gradient(90deg, #000 calc(var(--rev) - 3%), transparent var(--rev));
+  /* soldan sağa yazılma: maske 2 kat geniş; yumuşak kenarı soldan sağa doğrusal ilerler */
+  -webkit-mask-image: linear-gradient(90deg, #000 48%, transparent 52%);
+  mask-image: linear-gradient(90deg, #000 48%, transparent 52%);
+  -webkit-mask-size: 200% 100%; mask-size: 200% 100%;
+  -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+  -webkit-mask-position: 100% 0; mask-position: 100% 0;
 }
-.sig { --rev: 0%; animation: sigDraw 4s cubic-bezier(0.65, 0, 0.35, 1) 0.25s forwards; }
-@keyframes sigDraw { to { --rev: 104%; } }
+.sig { animation: sigDraw 4s cubic-bezier(0.45, 0.05, 0.3, 1) 0.2s forwards; }
+@keyframes sigDraw {
+  from { -webkit-mask-position: 100% 0; mask-position: 100% 0; }
+  to { -webkit-mask-position: -6% 0; mask-position: -6% 0; }
+}
 /* PC'de tam ad, dokunmatik cihazda MET imzası (JS beklemeden, ilk boyamada doğru olan) */
 .sig-met { display: none; font-size: clamp(5rem, 34vw, 9rem); }
 @media (pointer: coarse) { .sig-full { display: none; } .sig-met { display: inline-block; } }
-@media (prefers-reduced-motion: reduce) { .sig { animation: none; --rev: 104%; } }
+@media (prefers-reduced-motion: reduce) { .sig { animation: none; -webkit-mask-image: none; mask-image: none; } }
 
 /* ============ NAV ============ */
 .nav {
@@ -97,7 +103,7 @@ html:not(.js) #intro { display: none; }
 .hero {
   position: relative; min-height: 100svh; overflow: hidden;
   display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
-  padding-top: 96px; padding-bottom: 40px;
+  padding-top: 96px; padding-bottom: clamp(70px, 9vw, 130px);
 }
 .loop { position: absolute; z-index: 0; pointer-events: none; width: clamp(200px, 26vw, 420px); height: auto; will-change: transform; }
 .loop path { fill: none; stroke: var(--acc); stroke-width: 16; stroke-linecap: round; }
@@ -127,7 +133,7 @@ html:not(.js) #intro { display: none; }
 }
 
 /* ============ KIVRIMLI KURDELE ============ */
-.ribbon { position: relative; z-index: 4; margin-top: -5vw; margin-bottom: -2vw; }
+.ribbon { position: relative; z-index: 4; margin-top: 0; margin-bottom: -2vw; }
 .ribbon svg { display: block; width: 100%; height: auto; overflow: visible; }
 .ribbon .band { fill: none; stroke: var(--acc); stroke-width: 92; }
 .ribbon text { font-family: var(--f-head); font-weight: 800; font-size: 50px; text-transform: uppercase; fill: var(--pink); }
@@ -293,3 +299,5 @@ html.js .rv { opacity: 0; transform: translateY(28px); }
   html.js .rv { opacity: 1; transform: none; }
   .site:hover .site-view img, .site.play .site-view img { animation: none; }
 }
+
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }

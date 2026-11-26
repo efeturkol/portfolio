@@ -104,13 +104,12 @@ export default async function Home({
 
         {/* HAKKIMDA */}
         <section className="about px" id={t.about.id}>
-          <div className="label">{t.about.label}</div>
+          <h2 className="sr-only">{headOf(t.about.label)}</h2>
           <p className="about-text">{t.about.body.trim()}</p>
         </section>
 
         {/* DENEYİM */}
         <section className="exp px" id={t.timeline.id}>
-          <div className="label">{t.timeline.label}</div>
           <div className="sec-head">
             <h2 className="h-big">{headOf(t.timeline.label)}</h2>
           </div>
@@ -127,7 +126,6 @@ export default async function Home({
 
         {/* PROJELER */}
         <section className="work px" id={t.projects.id}>
-          <div className="label">{t.projects.label}</div>
           <div className="sec-head">
             <h2 className="h-big">{t.projects.heading}</h2>
             <a className="see-all" href="https://github.com/efeturkol" target="_blank" rel="noopener noreferrer">
@@ -152,7 +150,6 @@ export default async function Home({
 
         {/* WEB SİTELERİ */}
         <section className="sites px" id={t.websites.id}>
-          <div className="label">{t.websites.label}</div>
           <div className="sec-head">
             <h2 className="h-big">{t.websites.heading}</h2>
           </div>
@@ -191,7 +188,6 @@ export default async function Home({
 
         {/* YETENEKLER */}
         <section className="skills px" id={t.skills.id}>
-          <div className="label">{t.skills.label}</div>
           <div className="sec-head">
             <h2 className="h-big">{headOf(t.skills.label)}</h2>
           </div>
@@ -211,7 +207,6 @@ export default async function Home({
 
         {/* İLETİŞİM */}
         <section className="contact px" id={t.contact.id}>
-          <div className="label">{t.contact.label}</div>
           <h2 className="say">
             {t.contact.lines[0]}
             <br />
