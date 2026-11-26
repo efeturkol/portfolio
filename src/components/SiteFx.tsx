@@ -540,7 +540,7 @@ export default function SiteFx({ lang, projects, labels }: Props) {
       const sig = [...intro.querySelectorAll<HTMLElement>(".sig")].find((el) => el.offsetParent !== null);
       const anim = sig?.getAnimations?.()[0];
       if (anim && anim.playState !== "finished") {
-        anim.finished.then(() => { introT1 = window.setTimeout(lift, 650); }).catch(() => lift());
+        anim.finished.then(() => { introT1 = window.setTimeout(lift, 450); }).catch(() => lift());
       } else {
         introT1 = window.setTimeout(lift, 400);
       }

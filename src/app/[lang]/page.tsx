@@ -175,7 +175,6 @@ export default async function Home({
                     <i />
                     <i />
                     <i />
-                    <span>{s.host}</span>
                   </div>
                   <div className="site-view">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
