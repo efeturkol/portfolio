@@ -4,6 +4,11 @@ import { projectVisuals } from "@/lib/visuals";
 
 const EMAIL = "mahmutefeturkol@hotmail.com";
 const headOf = (label: string) => label.split("— ")[1] ?? label;
+// "Kurum — Rol" başlıklarını iki satıra böler: kurum büyük, rol altında küçük
+const splitRole = (title: string) => {
+  const m = title.match(/^(.*?)\s+[—-]\s+(.*)$/);
+  return m ? { org: m[1], role: m[2] } : { org: title, role: "" };
+};
 
 export default async function Home({
   params,
@@ -117,7 +122,10 @@ export default async function Home({
             {t.timeline.entries.map((e) => (
               <div className="row rv" key={e.title}>
                 <span className="yr label">{e.year}</span>
-                <span className="t">{e.title}</span>
+                <span className="t">
+                  {splitRole(e.title).org}
+                  {splitRole(e.title).role && <span className="r">{splitRole(e.title).role}</span>}
+                </span>
                 <span className="d">{e.description}</span>
               </div>
             ))}
@@ -161,7 +169,7 @@ export default async function Home({
           </div>
           <div className="site-grid">
             {t.websites.items.map((s) => (
-              <a className="site rv" key={s.url} href={s.url} target="_blank" rel="noopener noreferrer">
+              <a className="site rv" key={s.url} href={s.url} target="_blank" rel="noopener noreferrer" style={{ "--site": s.accent } as React.CSSProperties}>
                 <div className="site-win">
                   <div className="site-bar" aria-hidden="true">
                     <i />
@@ -175,11 +183,11 @@ export default async function Home({
                   </div>
                 </div>
                 <div className="site-meta">
-                  <div>
+                  <div className="site-head">
                     <h3>{s.name}</h3>
-                    <p>{s.description}</p>
+                    <span className="site-open">{t.websites.open} ↗</span>
                   </div>
-                  <span className="site-open">{t.websites.open} ↗</span>
+                  <p>{s.description}</p>
                 </div>
               </a>
             ))}

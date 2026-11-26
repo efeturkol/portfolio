@@ -72,22 +72,61 @@ export async function generateMetadata({
   };
 }
 
-const personJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  name: "Mahmut Efe Türkol",
-  jobTitle: "Jr. Backend Developer",
-  url: siteUrl,
-  email: "mailto:mahmutefeturkol@hotmail.com",
-  alumniOf: {
-    "@type": "CollegeOrUniversity",
-    name: "İnönü Üniversitesi",
-  },
-  sameAs: [
-    "https://github.com/efeturkol",
-    "https://linkedin.com/in/efeturkol",
-  ],
-};
+// Yapılandırılmış veri: kişi + freelance web tasarım hizmeti + yapılan siteler
+function jsonLd(lang: Lang) {
+  const t = content[lang];
+  const pageUrl = lang === "tr" ? siteUrl : `${siteUrl}/en`;
+  const personId = `${siteUrl}/#person`;
+  const tr = lang === "tr";
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": personId,
+        name: "Mahmut Efe Türkol",
+        jobTitle: "Jr. Backend Developer",
+        url: siteUrl,
+        email: "mailto:mahmutefeturkol@hotmail.com",
+        alumniOf: [
+          { "@type": "CollegeOrUniversity", name: "Marmara Üniversitesi" },
+          { "@type": "CollegeOrUniversity", name: "İnönü Üniversitesi" },
+        ],
+        knowsAbout: ["Backend Development", "AI", "LLM", "RAG", "Web Design", "Next.js", "SEO"],
+        sameAs: ["https://github.com/efeturkol", "https://linkedin.com/in/efeturkol"],
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": `${siteUrl}/#web-design`,
+        name: tr ? "Mahmut Efe Türkol — Freelance Web Tasarım" : "Mahmut Efe Türkol — Freelance Web Design",
+        url: `${pageUrl}#${t.websites.id}`,
+        description: t.websites.lead,
+        image: `${siteUrl}/icon.png`,
+        email: "mahmutefeturkol@hotmail.com",
+        areaServed: { "@type": "Country", name: tr ? "Türkiye" : "Turkey" },
+        founder: { "@id": personId },
+        priceRange: "₺₺",
+        hasOfferCatalog: {
+          "@type": "OfferCatalog",
+          name: tr ? "Web tasarım hizmetleri" : "Web design services",
+          itemListElement: (tr
+            ? ["Kurumsal web sitesi", "Kişisel web sitesi ve blog", "SEO uyumlu, mobil uyumlu site", "Web sitesi yenileme"]
+            : ["Corporate website", "Personal website and blog", "SEO-friendly, mobile-ready website", "Website redesign"]
+          ).map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
+        },
+      },
+      {
+        "@type": "ItemList",
+        name: t.websites.heading,
+        itemListElement: t.websites.items.map((s, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          item: { "@type": "WebSite", name: s.name, url: s.url, description: s.description, creator: { "@id": personId } },
+        })),
+      },
+    ],
+  };
+}
 
 export default async function RootLayout({ children, params }: LayoutProps) {
   const lang = (await params).lang as Lang;
@@ -96,11 +135,11 @@ export default async function RootLayout({ children, params }: LayoutProps) {
     <html lang={lang} className={`${outfit.variable} ${inter.variable} ${dafoe.variable}`} suppressHydrationWarning>
       <body>
         {/* JS açıksa giriş perdesi ve görünme animasyonları devreye girer; kapalıysa içerik doğrudan görünür */}
-        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js');if('scrollRestoration'in history)history.scrollRestoration='manual';" }} />
         {children}
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd(lang)) }}
         />
         <Analytics />
       </body>

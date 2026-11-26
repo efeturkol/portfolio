@@ -174,6 +174,10 @@ export default function SiteFx({ lang, projects, labels }: Props) {
       cleanups.push(() => t.removeEventListener(ev, fn, opt));
     };
 
+    /* F5'te nerede kalındıysa oradan değil, en baştan başlasın */
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    if (!location.hash) window.scrollTo(0, 0);
+
     /* ---------------- yumuşak scroll ---------------- */
     gsap.registerPlugin(ScrollTrigger);
     const lenis = reduce ? null : new Lenis({ lerp: 0.09 });
@@ -453,9 +457,9 @@ export default function SiteFx({ lang, projects, labels }: Props) {
             m.x += ((cd.ptr.x - b.left) / b.width - m.x) * f;
             m.y += (1 - (cd.ptr.y - b.top) / b.height - m.y) * f;
           }
-          // kart içi geçiş: kapak ↔ başlık kartı
-          const cyc = (now / 1000 + cd.phase) % 7;
-          const target = cyc > 4.6 ? 1 : 0;
+          // kart içi geçiş scroll'a bağlı: alttan başlık kartıyla girer, ortaya yaklaşınca ekran görüntüsüne döner
+          const mid = (b.top + b.height / 2) / wh;
+          const target = mid > 0.7 ? 1 : 0;
           cd.fade += (target - cd.fade) * (1 - Math.pow(1 - 0.32, r));
           u.uFade.value = cd.fade < 0.002 ? 0 : cd.fade;
         }
@@ -508,8 +512,22 @@ export default function SiteFx({ lang, projects, labels }: Props) {
       intro?.classList.add("lift");
       startSite();
     } else {
-      const wait = Math.max(0, 4900 - performance.now());
-      introT1 = window.setTimeout(() => { intro.classList.add("lift"); introT2 = window.setTimeout(startSite, 350); }, wait);
+      // perde, görünen imzanın çizimi GERÇEKTEN bitince kalkar (yavaş bağlantıda yarım kalmasın)
+      let done = false;
+      const lift = () => {
+        if (done) return;
+        done = true;
+        intro.classList.add("lift");
+        introT2 = window.setTimeout(startSite, 350);
+      };
+      const sig = [...intro.querySelectorAll<HTMLElement>(".sig")].find((el) => el.offsetParent !== null);
+      const anim = sig?.getAnimations?.()[0];
+      if (anim && anim.playState !== "finished") {
+        anim.finished.then(() => { introT1 = window.setTimeout(lift, 650); }).catch(() => lift());
+      } else {
+        introT1 = window.setTimeout(lift, 400);
+      }
+      window.setTimeout(lift, 9000); // her ihtimale karşı üst sınır
     }
 
     return () => {

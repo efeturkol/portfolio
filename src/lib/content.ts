@@ -81,6 +81,7 @@ type SiteContent = {
       host: string;
       description: string;
       image: string;
+      accent: string;
     }[];
   };
   skills: {
@@ -106,8 +107,14 @@ export const content: Record<Lang, SiteContent> = {
     meta: {
       title: "Mahmut Efe Türkol — Jr. Backend Developer | AI & LLM Integration",
       description:
-        "Marmara Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Backend geliştirme ve AI/LLM sistemleri üzerine çalışıyorum.",
+        "Marmara Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Backend ve AI/LLM sistemleri geliştiriyor, freelance olarak kurumsal web siteleri tasarlıyorum.",
       keywords: [
+        "Freelance Web Tasarım",
+        "Web Sitesi Yaptırma",
+        "Kurumsal Web Sitesi",
+        "Freelance Web Geliştirici",
+        "Web Tasarım İstanbul",
+        "SEO Uyumlu Web Sitesi",
         "Mahmut Efe Türkol",
         "Backend Developer",
         "AI",
@@ -166,15 +173,15 @@ export const content: Record<Lang, SiteContent> = {
       entries: [
         {
           year: "Eylül 2026 - Devam Ediyor",
-          title: "Marmara Üniversitesi — Özel Öğrenci",
-          description:
-            "Eylül 2026'dan itibaren özel öğrencilik kapsamında Bilgisayar Mühendisliği eğitimime Marmara Üniversitesi'nde devam ediyorum.",
-        },
-        {
-          year: "Eylül 2026 - Devam Ediyor",
           title: "FINRIX - Yazılım Stajyeri",
           description:
             "FINRIX'te yazılım stajyeri olarak yer alıyorum.",
+        },
+        {
+          year: "Eylül 2026 - Devam Ediyor",
+          title: "Marmara Üniversitesi",
+          description:
+            "Marmara Üniversitesi'nde özel öğrencilik kapsamında eğitimime devam ediyorum.",
         },
         {
           year: "Temmuz - Ağustos 2026",
@@ -296,6 +303,7 @@ export const content: Record<Lang, SiteContent> = {
           host: "seckindandin.com.tr",
           description: "Gayrimenkul danışmanı için kurumsal web sitesi; hizmet alanları, mülk değerleme formu ve ilan yönlendirmeleri.",
           image: "/sites/seckin.jpg",
+          accent: "#b3121f",
         },
         {
           name: "Doç. Dr. Burcu Kök",
@@ -303,6 +311,7 @@ export const content: Record<Lang, SiteContent> = {
           host: "drburcukok.com",
           description: "Psikiyatrist ve psikoterapist için kişisel web sitesi; uzmanlık alanları, yazılar ve randevu.",
           image: "/sites/burcu.jpg",
+          accent: "#5e2750",
         },
         {
           name: "Gümüş Metal",
@@ -310,6 +319,7 @@ export const content: Record<Lang, SiteContent> = {
           host: "gumusmetal.com.tr",
           description: "Bakır bara üreticisi için kurumsal site; ürün kataloğu, kesit hesaplayıcı ve teklif sihirbazı.",
           image: "/sites/gumus.jpg",
+          accent: "#e3761c",
         },
         {
           name: "mahmutefeturkol.com",
@@ -317,6 +327,7 @@ export const content: Record<Lang, SiteContent> = {
           host: "mahmutefeturkol.com",
           description: "Şu an gezdiğiniz portfolyo.",
           image: "/sites/portfolio.jpg",
+          accent: "#8e1b2e",
         },
       ],
     },
@@ -354,8 +365,13 @@ export const content: Record<Lang, SiteContent> = {
     meta: {
       title: "Mahmut Efe Türkol — Jr. Backend Developer | AI & LLM Integration",
       description:
-        "4th-year Computer Engineering student at Marmara University. Working on backend development and AI/LLM systems.",
+        "4th-year Computer Engineering student at Marmara University. I build backend and AI/LLM systems and design corporate websites as a freelancer.",
       keywords: [
+        "Freelance Web Developer",
+        "Freelance Web Design",
+        "Corporate Website",
+        "Website Design Istanbul",
+        "SEO Friendly Website",
         "Mahmut Efe Türkol",
         "Backend Developer",
         "AI",
@@ -414,15 +430,15 @@ export const content: Record<Lang, SiteContent> = {
       entries: [
         {
           year: "September 2026 - Present",
-          title: "Marmara University — Special Student",
-          description:
-            "Since September 2026, I have been continuing my Computer Engineering studies at Marmara University as a special student.",
-        },
-        {
-          year: "September 2026 - Present",
           title: "FINRIX — Software Intern",
           description:
             "Working as a software intern in the FINRIX.",
+        },
+        {
+          year: "September 2026 - Present",
+          title: "Marmara University",
+          description:
+            "I'm continuing my studies at Marmara University as a special student.",
         },
         {
           year: "July - August 2026",
@@ -545,6 +561,7 @@ export const content: Record<Lang, SiteContent> = {
           host: "seckindandin.com.tr",
           description: "Corporate website for a real estate consultant; service areas, a property valuation form and listing links.",
           image: "/sites/seckin.jpg",
+          accent: "#b3121f",
         },
         {
           name: "Doç. Dr. Burcu Kök",
@@ -552,6 +569,7 @@ export const content: Record<Lang, SiteContent> = {
           host: "drburcukok.com",
           description: "Personal website for a psychiatrist and psychotherapist; areas of expertise, articles and appointments.",
           image: "/sites/burcu.jpg",
+          accent: "#5e2750",
         },
         {
           name: "Gümüş Metal",
@@ -559,6 +577,7 @@ export const content: Record<Lang, SiteContent> = {
           host: "gumusmetal.com.tr",
           description: "Corporate site for a copper busbar manufacturer; product catalog, cross-section calculator and quote wizard.",
           image: "/sites/gumus.jpg",
+          accent: "#e3761c",
         },
         {
           name: "mahmutefeturkol.com",
@@ -566,6 +585,7 @@ export const content: Record<Lang, SiteContent> = {
           host: "mahmutefeturkol.com",
           description: "The portfolio you're browsing right now.",
           image: "/sites/portfolio.jpg",
+          accent: "#8e1b2e",
         },
       ],
     },
