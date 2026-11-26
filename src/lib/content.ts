@@ -67,6 +67,22 @@ type SiteContent = {
     allGithub: string;
     items: ProjectItem[];
   };
+  websites: {
+    id: string;
+    label: string;
+    heading: string;
+    lead: string;
+    cta: string;
+    mailSubject: string;
+    open: string;
+    items: {
+      name: string;
+      url: string;
+      host: string;
+      description: string;
+      image: string;
+    }[];
+  };
   skills: {
     id: string;
     label: string;
@@ -109,6 +125,7 @@ export const content: Record<Lang, SiteContent> = {
         { label: "Hakkımda", href: "#hakkimda" },
         { label: "Deneyim", href: "#deneyim" },
         { label: "Projeler", href: "#projeler" },
+        { label: "Web Siteleri", href: "#web-siteleri" },
         { label: "Yetenekler", href: "#yetenekler" },
         { label: "İletişim", href: "#iletisim" },
       ],
@@ -258,9 +275,48 @@ export const content: Record<Lang, SiteContent> = {
         },
       ],
     },
+    websites: {
+      id: "web-siteleri",
+      label: "04 — Web Siteleri",
+      heading: "Web Siteleri",
+      lead: "Web sitelerini freelance olarak da yapıyorum. İşletmeniz, kliniğiniz ya da kişisel markanız için hızlı açılan, telefonda kusursuz görünen ve Google'da bulunabilen bir site mi istiyorsunuz? Tasarımdan yayına kadar her adımı üstleniyor, uygun fiyatlarla çalışıyorum. Bana ulaşın, sitenizi birlikte planlayalım.",
+      cta: "Teklif iste",
+      mailSubject: "Web sitesi için teklif",
+      open: "Siteyi aç",
+      items: [
+        {
+          name: "Seçkin Dandin",
+          url: "https://seckindandin.com.tr/",
+          host: "seckindandin.com.tr",
+          description: "Gayrimenkul danışmanı için kurumsal web sitesi; hizmet alanları, mülk değerleme formu ve ilan yönlendirmeleri.",
+          image: "/sites/seckin.jpg",
+        },
+        {
+          name: "Doç. Dr. Burcu Kök",
+          url: "https://www.drburcukok.com/",
+          host: "drburcukok.com",
+          description: "Psikiyatrist ve psikoterapist için kişisel web sitesi; uzmanlık alanları, yazılar ve randevu.",
+          image: "/sites/burcu.jpg",
+        },
+        {
+          name: "Gümüş Metal",
+          url: "https://gumusmetal.com.tr/",
+          host: "gumusmetal.com.tr",
+          description: "Bakır bara üreticisi için kurumsal site; ürün kataloğu, kesit hesaplayıcı ve teklif sihirbazı.",
+          image: "/sites/gumus.jpg",
+        },
+        {
+          name: "mahmutefeturkol.com",
+          url: "https://mahmutefeturkol.com/",
+          host: "mahmutefeturkol.com",
+          description: "Şu an gezdiğiniz portfolyo.",
+          image: "/sites/portfolio.jpg",
+        },
+      ],
+    },
     skills: {
       id: "yetenekler",
-      label: "04 — Yetenekler",
+      label: "05 — Yetenekler",
       groups: [
         { category: "Diller", items: ["Python", "Java", "Kotlin", "TypeScript"] },
         { category: "AI / LLM", items: ["RAG", "scikit-learn"] },
@@ -278,7 +334,7 @@ export const content: Record<Lang, SiteContent> = {
     },
     contact: {
       id: "iletisim",
-      label: "05 — İletişim",
+      label: "06 — İletişim",
       lines: ["Bana", "Ulaşın"],
       body: "Staj ve yeni başlayan seviyesindeki iş fırsatları hakkında konuşmak ya da sadece merhaba demek için bana e-posta gönderebilirsiniz. En kısa sürede dönüş yaparım.",
       button: "E-posta Gönder",
@@ -311,6 +367,7 @@ export const content: Record<Lang, SiteContent> = {
         { label: "About", href: "#about" },
         { label: "Experience", href: "#experience" },
         { label: "Projects", href: "#projects" },
+        { label: "Websites", href: "#websites" },
         { label: "Skills", href: "#skills" },
         { label: "Contact", href: "#contact" },
       ],
@@ -461,9 +518,48 @@ export const content: Record<Lang, SiteContent> = {
         },
       ],
     },
+    websites: {
+      id: "websites",
+      label: "04 — Websites",
+      heading: "Websites",
+      lead: "I also build websites as a freelancer. Need a site for your business, clinic or personal brand that loads fast, looks great on phones and can be found on Google? I handle every step from design to launch, at affordable prices. Get in touch and let's plan your site together.",
+      cta: "Request a quote",
+      mailSubject: "Website quote request",
+      open: "Visit site",
+      items: [
+        {
+          name: "Seçkin Dandin",
+          url: "https://seckindandin.com.tr/",
+          host: "seckindandin.com.tr",
+          description: "Corporate website for a real estate consultant; service areas, a property valuation form and listing links.",
+          image: "/sites/seckin.jpg",
+        },
+        {
+          name: "Doç. Dr. Burcu Kök",
+          url: "https://www.drburcukok.com/",
+          host: "drburcukok.com",
+          description: "Personal website for a psychiatrist and psychotherapist; areas of expertise, articles and appointments.",
+          image: "/sites/burcu.jpg",
+        },
+        {
+          name: "Gümüş Metal",
+          url: "https://gumusmetal.com.tr/",
+          host: "gumusmetal.com.tr",
+          description: "Corporate site for a copper busbar manufacturer; product catalog, cross-section calculator and quote wizard.",
+          image: "/sites/gumus.jpg",
+        },
+        {
+          name: "mahmutefeturkol.com",
+          url: "https://mahmutefeturkol.com/",
+          host: "mahmutefeturkol.com",
+          description: "The portfolio you're browsing right now.",
+          image: "/sites/portfolio.jpg",
+        },
+      ],
+    },
     skills: {
       id: "skills",
-      label: "04 — Skills",
+      label: "05 — Skills",
       groups: [
         { category: "Languages", items: ["Python", "Java", "Kotlin", "TypeScript"] },
         { category: "AI / LLM", items: ["RAG", "scikit-learn"] },
@@ -481,7 +577,7 @@ export const content: Record<Lang, SiteContent> = {
     },
     contact: {
       id: "contact",
-      label: "05 — Contact",
+      label: "06 — Contact",
       lines: ["Get In", "Touch"],
       body: "Feel free to email me about internships and entry-level opportunities — or just to say hi. I'll get back to you as soon as I can.",
       button: "Send an Email",

@@ -1,18 +1,26 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Outfit, Inter, Mr_Dafoe } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { content, langs, type Lang } from "@/lib/content";
 import { siteUrl } from "@/lib/site";
 import "../globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const outfit = Outfit({
+  variable: "--font-outfit",
   subsets: ["latin", "latin-ext"],
+  weight: ["500", "600", "700", "800"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin", "latin-ext"],
+  weight: ["400", "500", "600"],
+});
+
+const dafoe = Mr_Dafoe({
+  variable: "--font-dafoe",
+  subsets: ["latin", "latin-ext"],
+  weight: "400",
 });
 
 export const dynamicParams = false;
@@ -85,8 +93,10 @@ export default async function RootLayout({ children, params }: LayoutProps) {
   const lang = (await params).lang as Lang;
 
   return (
-    <html lang={lang}>
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+    <html lang={lang} className={`${outfit.variable} ${inter.variable} ${dafoe.variable}`} suppressHydrationWarning>
+      <body>
+        {/* JS açıksa giriş perdesi ve görünme animasyonları devreye girer; kapalıysa içerik doğrudan görünür */}
+        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
         {children}
         <script
           type="application/ld+json"
