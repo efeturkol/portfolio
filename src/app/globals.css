@@ -59,7 +59,7 @@ html:not(.js) #intro { display: none; }
   to { -webkit-mask-position: -6% 0; mask-position: -6% 0; }
 }
 /* PC'de tam ad, dokunmatik cihazda MET imzası (JS beklemeden, ilk boyamada doğru olan) */
-.sig-met { display: none; font-size: clamp(5rem, 34vw, 9rem); }
+.sig-met { display: none; font-size: clamp(5rem, 34vw, 9rem); padding-right: 0.75em; } /* T'nin uzun kuyruğu: sağ pay hem ucu kırpmaz hem mürekkebi ortalar */
 @media (pointer: coarse) { .sig-full { display: none; } .sig-met { display: inline-block; } }
 @media (prefers-reduced-motion: reduce) { .sig { animation: none; -webkit-mask-image: none; mask-image: none; } }
 
