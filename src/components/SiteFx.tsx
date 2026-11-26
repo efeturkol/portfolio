@@ -143,13 +143,23 @@ const loadImg = (src: string) =>
   });
 
 /** Projenin adını, kendi renginde büyük harflerle yazan başlık kartı (kart içi geçişte kullanılır) */
-function titleCanvas(name: string, v: ProjectVisual, lang: Lang, family: string) {
+function titleCanvas(name: string, v: ProjectVisual, lang: Lang, family: string, sigFamily: string) {
   const W = 1600, H = 900;
   const cv = document.createElement("canvas");
   cv.width = W; cv.height = H;
   const x = cv.getContext("2d");
   if (!x) return cv;
   x.fillStyle = v.color; x.fillRect(0, 0, W, H);
+  if (v.sig) {
+    // girişteki imza gibi: el yazısıyla tam ad, ortada
+    const text = "Mahmut Efe Türkol";
+    x.font = `400 220px ${sigFamily}`;
+    const fs = Math.min(260, (220 * (W * 0.8)) / x.measureText(text).width);
+    x.font = `400 ${fs}px ${sigFamily}`;
+    x.fillStyle = v.ink; x.textAlign = "center"; x.textBaseline = "middle";
+    x.fillText(text, W / 2, H * 0.5);
+    return cv;
+  }
   const lines = name.toLocaleUpperCase(v.titleLang ?? lang).split(" ");
   let fs = 400;
   x.font = `800 ${fs}px ${family}`;
@@ -358,7 +368,9 @@ export default function SiteFx({ lang, projects, labels }: Props) {
 
       // yazı tipi (next/font'un ürettiği aile adı) başlık kartları için
       try { await document.fonts.ready; } catch {}
-      const family = getComputedStyle(document.documentElement).getPropertyValue("--font-outfit").trim() || "sans-serif";
+      const rootStyle = getComputedStyle(document.documentElement);
+      const family = rootStyle.getPropertyValue("--font-outfit").trim() || "sans-serif";
+      const sigFamily = rootStyle.getPropertyValue("--font-dafoe").trim() || "cursive";
 
       // görsel WebGL'de okunamıyorsa (ör. güvenlik) şeridi açma: düz görsel kartlar kalır
       const first = await loadImg(projects[0].visual.cover[lang]);
@@ -369,9 +381,9 @@ export default function SiteFx({ lang, projects, labels }: Props) {
       const cards = await Promise.all(
         projects.map(async (p, i) => {
           const img = i === 0 ? first : await loadImg(p.visual.cover[lang]);
-          const main = img ? new THREE.Texture(img) : new THREE.CanvasTexture(titleCanvas(p.title, p.visual, lang, family));
+          const main = img ? new THREE.Texture(img) : new THREE.CanvasTexture(titleCanvas(p.title, p.visual, lang, family, sigFamily));
           main.needsUpdate = true;
-          const tcv = titleCanvas(p.title, p.visual, lang, family);
+          const tcv = titleCanvas(p.title, p.visual, lang, family, sigFamily);
           const title = new THREE.CanvasTexture(tcv);
           for (const t of [main, title]) { t.minFilter = THREE.LinearFilter; t.generateMipmaps = false; textures.push(t); }
           const mw = img ? img.naturalWidth : 1600, mh = img ? img.naturalHeight : 900;
