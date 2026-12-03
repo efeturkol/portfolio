@@ -105,9 +105,9 @@ type SiteContent = {
 export const content: Record<Lang, SiteContent> = {
   tr: {
     meta: {
-      title: "Mahmut Efe Türkol — Jr. Backend Developer | AI & LLM Integration",
+      title: "Mahmut Efe Türkol — Yazılım Mühendisi | Yapay Zekâ & Veri Sistemleri",
       description:
-        "Marmara Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Backend ve AI/LLM sistemleri geliştiriyor, freelance olarak kurumsal web siteleri tasarlıyorum.",
+        "Marmara Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisi ve Finrix'te Yazılım Mühendisi Stajyeriyim. Yapay zekâ, RAG/LLM ve veri sistemleri geliştiriyor, freelance olarak kurumsal web siteleri tasarlıyorum.",
       keywords: [
         "Freelance Web Tasarım",
         "Web Sitesi Yaptırma",
@@ -116,7 +116,8 @@ export const content: Record<Lang, SiteContent> = {
         "Web Tasarım İstanbul",
         "SEO Uyumlu Web Sitesi",
         "Mahmut Efe Türkol",
-        "Backend Developer",
+        "Yazılım Mühendisi",
+        "Yapay Zekâ",
         "AI",
         "LLM",
         "RAG",
@@ -146,8 +147,8 @@ export const content: Record<Lang, SiteContent> = {
     hero: {
       id: "ana-sayfa",
       status: "Staj & İş Tekliflerine Açığım",
-      role: "Jr. Backend Developer · AI & LLM Integration",
-      bio: "Marmara Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Backend geliştirme ve AI/LLM sistemleri üzerine çalışıyorum.",
+      role: "Yazılım Mühendisi · Yapay Zekâ & Veri Sistemleri",
+      bio: "Marmara Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisi ve Finrix'te Yazılım Mühendisi Stajyeriyim. Yapay zekâ, RAG/LLM ve veri sistemleri geliştiriyorum.",
       cvHref: "/cv.pdf",
       cvLabel: "CV İndir",
       projectsLabel: "Projelerimi Gör",
@@ -164,59 +165,59 @@ export const content: Record<Lang, SiteContent> = {
     about: {
       id: "hakkimda",
       label: "01 — Hakkımda",
-      lines: ["Backend geliştirme ve", "AI/LLM sistemleri üzerine", "çalışıyorum."],
-      body: "Marmara Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Backend geliştirme ve AI/LLM sistemleri üzerine çalışıyorum. Üniversite boyunca IEEE ve Google Developer Student Clubs topluluklarının yönetiminde aktif olarak rol aldım, bu süreçte liderlik deneyimi kazandım. Kurumsal yazılım geliştirme ve bulut teknolojileri alanında kendimi sürekli geliştirmeye devam ediyor, yeni teknolojilere açık bir şekilde ilerliyorum. ",
+      lines: ["Yapay zekâ ve", "veri sistemleri", "geliştiriyorum."],
+      body: "Marmara Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim ve şu anda Finrix'te Yazılım Mühendisi Stajyeri olarak çalışıyorum. Python ile veri analizi, satış tahminleme ve RAG/LLM sistemleri geliştiriyorum; veri toplama ve etiketlemeden model fine-tuning'e, modeli REST API olarak sunmaya kadar uçtan uca çalışıyorum. Üniversite boyunca IEEE ve Google Developer Student Clubs topluluklarının yönetiminde aktif rol aldım. Yapay zekâyı gerçek ürünlere entegre eden, ölçeklenebilir ve güvenilir yazılımlar geliştirmek istiyorum.",
     },
     timeline: {
       id: "deneyim",
       label: "02 — Deneyim",
       entries: [
         {
-          year: "Eylül 2026 - Devam Ediyor",
-          title: "FINRIX - Yazılım Stajyeri",
+          year: "Eylül 2026 — Devam Ediyor",
+          title: "Finrix — Yazılım Mühendisi Stajyeri",
           description:
-            "FINRIX'te yazılım stajyeri olarak yer alıyorum.",
+            "Boğaziçi Üniversitesi Teknopark'ta, Marmara İş Yeri Eğitimi kapsamında. Walmart M5 veri setinde özel günlerin satışa etkisini Python ile analiz edip perakende yapay zekâ Ar-Ge projesi için tahminleme ve fizibilite raporları hazırladım. BIST30 hisselerinde yatırım stratejilerini backtest ettim, çok ajanlı finans asistanı FinrixLLM'i test ettim ve TÜBİTAK 1507 başvurusuna katkı sağladım.",
         },
         {
-          year: "Eylül 2026 - Devam Ediyor",
+          year: "Eylül 2026 — Devam Ediyor",
           title: "Marmara Üniversitesi",
           description:
             "Marmara Üniversitesi'nde özel öğrencilik kapsamında eğitimime devam ediyorum.",
         },
         {
-          year: "Temmuz - Ağustos 2026",
+          year: "Temmuz — Ağustos 2026",
           title: "Yeşilyurt Belediyesi — Yazılım Stajyeri",
           description:
-            "Malatya Yeşilyurt Belediyesi Bilgi İşlem Müdürlüğü'nde yazılım stajyeri olarak yer alıyorum. Backend geliştirme ve sistem entegrasyonu üzerine çalışıyorum.",
+            "Malatya Yeşilyurt Belediyesi Bilgi İşlem Müdürlüğü'nde yazılım stajı yaptım; backend geliştirme ve sistem entegrasyonu üzerine çalıştım.",
         },
         {
-          year: "Haziran — Temmuz 2026",
-          title: "Microsoft Bulut Yaz Okulu — Yazılım & AI Stajyeri",
+          year: "Mayıs — Temmuz 2026",
+          title: "Microsoft Türkiye — Yazılım & Yapay Zekâ Stajyeri",
           description:
-            "Phi-3.5 Mini, Foundry Local ve PostgreSQL kullanarak BDDK dokümanları için RAG asistanı geliştirdim; doküman parçalama, embedding, retrieval ve yanıt üretme süreçlerini uçtan uca uyguladım.",
+            "AI Innovators Internship Program kapsamında Phi-3.5 Mini, Foundry Local ve PostgreSQL ile 16 BDDK regülasyon dokümanı üzerinde soru yanıtlayan, tamamen çevrim dışı bir RAG asistanı geliştirdim; doküman parçalama, embedding, retrieval ve yanıt üretme adımlarını uçtan uca uyguladım.",
         },
         {
           year: "Temmuz 2025 — Nisan 2026",
-          title: "IEEE İnönü — Co-Lead & Denetleme Kurulu Başkanı",
+          title: "IEEE İnönü — Başkan Yardımcısı & Denetim Kurulu Başkanı",
           description:
             "Teknik etkinlik planlaması ve ekip koordinasyonunu yönettim; üye gelişim süreçlerinden sorumlu oldum.",
         },
         {
           year: "Ağustos 2024 — Temmuz 2025",
-          title: "Google Developers Student Club — Co-Lead",
+          title: "Google Developer Student Clubs — Başkan Yardımcısı",
           description:
             "Workshop ve hackathon etkinliklerinin planlanmasına ve yürütülmesine katkı sağladım; proje gruplarının oluşturulması ve koordinasyonunda görev aldım.",
         },
         {
-          year: "Ağustos 2023 — Ağustos 2024",
-          title: "Google Developers Student Club — Core Team Member",
+          year: "Ağustos 2023 — Temmuz 2024",
+          title: "Google Developer Student Clubs — Çekirdek Ekip Üyesi",
           description:
             "Etkinlik organizasyonunda ve teknik içerik üretiminde görev aldım.",
         },
         {
-          year: "2023",
+          year: "Ekim 2023 — Eylül 2026",
           title: "İnönü Üniversitesi",
-          description: "Bilgisayar Mühendisliği eğitimine başladım.",
+          description: "Mühendislik Fakültesi, Bilgisayar Mühendisliği. Eğitimime Marmara Üniversitesi'nde devam ediyorum.",
         },
       ],
     },
@@ -230,11 +231,19 @@ export const content: Record<Lang, SiteContent> = {
       allGithub: "Tümü GitHub'da",
       items: [
         {
+          index: "07",
+          title: "Çevrim Dışı RAG Savunması",
+          description:
+            "Bitirme projem: çevrim dışı RAG sistemlerinde belgelere gömülü zararlı yönlendirmelere (prompt injection) karşı hafif bir savunma yöntemi ve bunun için bir Türkçe veri seti geliştiriyoruz. 2 kişilik ekip.",
+          tags: ["Python", "RAG", "LLM Güvenliği"],
+          status: "Bitirme Projesi · Devam Ediyor",
+        },
+        {
           index: "01",
           title: "BDDK RAG Sistemi",
           description:
-            "Microsoft Bulut Yaz Okulu 2026 kapsamında geliştirilen, tamamen çevrimdışı BDDK & KVKK mevzuat soru-cevap asistanı. Phi-3.5 Mini (Microsoft Foundry Local) ve bu proje için fine-tune edilmiş özel bir embedding modeliyle çalışan RAG sistemi; her yanıtı dayandığı belge ve benzerlik skoruyla birlikte gösterir. FastAPI + React.",
-          tags: ["Python", "RAG", "LLM", "FastAPI", "React"],
+            "Microsoft Türkiye AI Innovators Internship Program kapsamında geliştirdiğim, tamamen çevrim dışı BDDK & KVKK mevzuat soru-cevap asistanı. 16 regülasyon dokümanı üzerinde Phi-3.5 Mini (Microsoft Foundry Local), PostgreSQL ve bu proje için fine-tune edilmiş özel bir embedding modeliyle çalışan RAG sistemi; her yanıtı dayandığı belge ve benzerlik skoruyla birlikte gösterir. FastAPI + React.",
+          tags: ["Python", "RAG", "LLM", "PostgreSQL", "FastAPI"],
           image: "/projects/rag.png",
           github: "https://github.com/efeturkol/bddk-rag-assistant",
           status: "Tamamlandı",
@@ -252,7 +261,7 @@ export const content: Record<Lang, SiteContent> = {
           title: "İnşirah",
           description:
             "Namaz vakitleri, dualar, Kur'an ve tesbih özelliklerini bir araya getiren iOS uygulaması. App Store'da yayında; reklam destekli ve tamamen ücretsiz.",
-          tags: ["React Native", "Expo", "TypeScript"],
+          tags: ["Expo", "React Native", "TypeScript", "AdMob"],
           image: "/projects/insirah.png",
           demo: "https://apps.apple.com/app/id6790176500",
           demoLabel: "App Store",
@@ -263,7 +272,7 @@ export const content: Record<Lang, SiteContent> = {
           title: "Gezio",
           description:
             "Kullanıcıya özel rota planlama ve interaktif harita entegrasyonu içeren kişiselleştirilmiş Türkiye seyahat planlayıcısı. Web sürümü tamamlandı; mobil uygulama olarak geliştirilmesi sürüyor.",
-          tags: ["React", "TypeScript", "Supabase", "Leaflet"],
+          tags: ["React", "Vite", "Supabase", "Leaflet", "OSRM"],
           image: "/projects/gezio.png",
           demo: "https://gezio-delta.vercel.app",
           status: "Yayında",
@@ -272,8 +281,8 @@ export const content: Record<Lang, SiteContent> = {
           index: "05",
           title: "FarmaIQ",
           description:
-            "Türkçe sosyal medya verilerinden olumsuz ilaç reaksiyonlarını tespit eden doğal dil işleme projesi. BERTurk modeli fine-tuning edilerek sınıflandırma gerçekleştirildi.",
-          tags: ["Python", "BERTurk", "NLP", "Fine-tuning"],
+            "Türkçe kullanıcı yorumlarında ilaç yan etkisi tespiti. Forum, sosyal medya ve anketten 25 ilaca ait 476 yorumu toplayıp etiketledim; BERTurk'ü fine-tune ederek %95 doğruluk ve 0,95 macro F1'e ulaştım (TF-IDF + Lojistik Regresyon baseline: %76). Modeli FastAPI ile REST API olarak sundum ve React arayüzü geliştirdim.",
+          tags: ["Python", "PyTorch", "BERTurk", "FastAPI", "React"],
           github: "https://github.com/efeturkol/farmaiq",
           status: "Tamamlandı",
         },
@@ -281,7 +290,7 @@ export const content: Record<Lang, SiteContent> = {
           index: "06",
           title: "Portfolyo",
           description:
-            "Üzerinde bulunduğunuz bu site. Next.js ile geliştirilmiş; iki dilli (TR/EN), Three.js parçacık arka planı ve GSAP animasyonları içeren kişisel portfolyo. SEO, güvenlik başlıkları ve erişilebilirlik gözetilerek Vercel'de yayınlandı.",
+            "Üzerinde bulunduğunuz bu site. Next.js ile geliştirilmiş; iki dilli (TR/EN), Three.js ile WebGL proje kartları ve GSAP animasyonları içeren kişisel portfolyo. SEO, güvenlik başlıkları ve erişilebilirlik gözetilerek Vercel'de yayınlandı.",
           tags: ["Next.js", "TypeScript", "Three.js", "GSAP"],
           github: "https://github.com/efeturkol/portfolio",
           status: "Yayında",
@@ -335,18 +344,12 @@ export const content: Record<Lang, SiteContent> = {
       id: "yetenekler",
       label: "05 — Yetenekler",
       groups: [
-        { category: "Diller", items: ["Python", "Java", "Kotlin", "TypeScript"] },
-        { category: "AI / LLM", items: ["RAG", "scikit-learn"] },
-        {
-          category: "Frontend",
-          items: ["JavaScript", "React", "HTML", "CSS", "React Native / Expo"],
-        },
-        { category: "Backend", items: ["Node.js", "REST API"] },
-        { category: "Veritabanı", items: ["PostgreSQL", "Supabase"] },
-        {
-          category: "Araçlar",
-          items: ["Git", "Vercel", "Microsoft Azure"],
-        },
+        { category: "Programlama", items: ["Python", "SQL", "TypeScript", "JavaScript", "Java"] },
+        { category: "Yapay Zekâ / LLM", items: ["RAG", "LLM Entegrasyonu", "Embedding & Retrieval", "Fine-tuning"] },
+        { category: "Veri & Makine Öğrenmesi", items: ["pandas", "scikit-learn", "Zaman Serisi Tahminleme"] },
+        { category: "Web & Backend", items: ["FastAPI", "Node.js", "REST API", "React", "PostgreSQL"] },
+        { category: "Mobil", items: ["React Native / Expo"] },
+        { category: "Araçlar", items: ["Git", "Supabase", "Vercel"] },
       ],
     },
     contact: {
@@ -359,13 +362,13 @@ export const content: Record<Lang, SiteContent> = {
       copyHint: "Kopyalamak için tıkla",
       copied: "kopyalandı ✓",
     },
-    ogTagline: "Backend geliştirme ve AI/LLM sistemleri üzerine çalışıyorum.",
+    ogTagline: "Yapay zekâ, RAG/LLM ve veri sistemleri geliştiriyorum.",
   },
   en: {
     meta: {
-      title: "Mahmut Efe Türkol — Jr. Backend Developer | AI & LLM Integration",
+      title: "Mahmut Efe Türkol — Software Engineer | AI & Data Systems",
       description:
-        "4th-year Computer Engineering student at Marmara University. I build backend and AI/LLM systems and design corporate websites as a freelancer.",
+        "Final-year Computer Engineering student at Marmara University and Software Engineer Intern at Finrix. I build AI, RAG/LLM and data systems and design corporate websites as a freelancer.",
       keywords: [
         "Freelance Web Developer",
         "Freelance Web Design",
@@ -373,7 +376,7 @@ export const content: Record<Lang, SiteContent> = {
         "Website Design Istanbul",
         "SEO Friendly Website",
         "Mahmut Efe Türkol",
-        "Backend Developer",
+        "Software Engineer",
         "AI",
         "LLM",
         "RAG",
@@ -403,8 +406,8 @@ export const content: Record<Lang, SiteContent> = {
     hero: {
       id: "home",
       status: "Open to Internship & Job Offers",
-      role: "Jr. Backend Developer · AI & LLM Integration",
-      bio: "4th-year Computer Engineering student at Marmara University. I work on backend development and AI/LLM systems.",
+      role: "Software Engineer · AI & Data Systems",
+      bio: "Final-year Computer Engineering student at Marmara University, currently a Software Engineer Intern at Finrix. I build AI, RAG/LLM and data systems.",
       cvHref: "/cv-en.pdf",
       cvLabel: "Download CV",
       projectsLabel: "View My Projects",
@@ -421,36 +424,36 @@ export const content: Record<Lang, SiteContent> = {
     about: {
       id: "about",
       label: "01 — About",
-      lines: ["I work on backend", "development and", "AI/LLM systems."],
-      body: "I'm a 4th-year Computer Engineering student at Marmara University, working on backend development and AI/LLM systems. Throughout university, I took an active role in leading the IEEE and Google Developer Student Clubs communities, gaining hands-on leadership experience along the way. I keep growing in enterprise software development and cloud technologies, staying open to new tools and technologies.",
+      lines: ["I build AI", "and data", "systems."],
+      body: "I'm a final-year Computer Engineering student at Marmara University, currently working as a Software Engineer Intern at Finrix. I build data analysis, sales forecasting and RAG/LLM systems in Python, working end to end: from collecting and labeling data and fine-tuning models to serving them through REST APIs. Throughout university, I took an active role in leading the IEEE and Google Developer Student Clubs communities. I want to build scalable, reliable software that brings AI into real products.",
     },
     timeline: {
       id: "experience",
       label: "02 — Experience",
       entries: [
         {
-          year: "September 2026 - Present",
-          title: "FINRIX — Software Intern",
+          year: "September 2026 — Present",
+          title: "Finrix — Software Engineer Intern",
           description:
-            "Working as a software intern in the FINRIX.",
+            "At Boğaziçi University Technopark, under Marmara University's Workplace Training program. Analyzed the effect of special days on sales in the Walmart M5 dataset with Python and prepared forecasting and feasibility reports for a retail AI R&D project. Backtested investment strategies on BIST30 stocks, tested the multi-agent finance assistant FinrixLLM, and contributed to a TÜBİTAK 1507 grant application.",
         },
         {
-          year: "September 2026 - Present",
+          year: "September 2026 — Present",
           title: "Marmara University",
           description:
             "I'm continuing my studies at Marmara University as a special student.",
         },
         {
-          year: "July - August 2026",
+          year: "July — August 2026",
           title: "Yeşilyurt Municipality — Software Intern",
           description:
-            "Working as a software intern in the IT Department of Yeşilyurt Municipality (Malatya). Focusing on backend development and system integration.",
+            "Interned in the IT Department of Yeşilyurt Municipality (Malatya), working on backend development and system integration.",
         },
         {
-          year: "June — July 2026",
-          title: "Microsoft Cloud Summer School — Software & AI Intern",
+          year: "May — July 2026",
+          title: "Microsoft Türkiye — Software & AI Intern",
           description:
-            "Built a RAG assistant for BDDK compliance documents using Phi-3.5 Mini, Foundry Local, and PostgreSQL; implemented the full pipeline end-to-end: document chunking, embedding, retrieval, and response generation.",
+            "Under the AI Innovators Internship Program, built a fully offline RAG assistant that answers questions over 16 Turkish banking regulation (BDDK) documents using Phi-3.5 Mini, Foundry Local and PostgreSQL; implemented the end-to-end pipeline: document chunking, embedding, retrieval and answer generation.",
         },
         {
           year: "July 2025 — April 2026",
@@ -460,20 +463,20 @@ export const content: Record<Lang, SiteContent> = {
         },
         {
           year: "August 2024 — July 2025",
-          title: "Google Developers Student Club — Co-Lead",
+          title: "Google Developer Student Clubs — Co-Lead",
           description:
             "Contributed to the planning and execution of workshops and hackathons; took part in forming and coordinating project groups.",
         },
         {
-          year: "August 2023 — August 2024",
-          title: "Google Developers Student Club — Core Team Member",
+          year: "August 2023 — July 2024",
+          title: "Google Developer Student Clubs — Core Team Member",
           description:
             "Took part in event organization and technical content creation.",
         },
         {
-          year: "2023",
+          year: "October 2023 — September 2026",
           title: "İnönü University",
-          description: "Started my Computer Engineering degree.",
+          description: "Faculty of Engineering, Computer Engineering. I'm continuing my studies at Marmara University.",
         },
       ],
     },
@@ -487,11 +490,19 @@ export const content: Record<Lang, SiteContent> = {
       allGithub: "All on GitHub",
       items: [
         {
+          index: "07",
+          title: "Offline RAG Defense",
+          description:
+            "My graduation project: a lightweight defense against malicious instructions embedded in documents (prompt injection) for offline RAG systems, along with a Turkish dataset to evaluate it. 2-person team.",
+          tags: ["Python", "RAG", "LLM Security"],
+          status: "Graduation Project · Ongoing",
+        },
+        {
           index: "01",
           title: "BDDK RAG System",
           description:
-            "Fully offline BDDK & KVKK regulatory Q&A assistant built during Microsoft Cloud Summer School 2026. A RAG system running on Phi-3.5 Mini (Microsoft Foundry Local) with a custom embedding model fine-tuned for this project; every answer is shown with its source document and similarity score. FastAPI + React.",
-          tags: ["Python", "RAG", "LLM", "FastAPI", "React"],
+            "Fully offline BDDK & KVKK regulatory Q&A assistant built during Microsoft Türkiye's AI Innovators Internship Program. A RAG system over 16 regulation documents running on Phi-3.5 Mini (Microsoft Foundry Local), PostgreSQL and a custom embedding model fine-tuned for this project; every answer is shown with its source document and similarity score. FastAPI + React.",
+          tags: ["Python", "RAG", "LLM", "PostgreSQL", "FastAPI"],
           image: "/projects/rag.png",
           github: "https://github.com/efeturkol/bddk-rag-assistant",
           status: "Completed",
@@ -510,7 +521,7 @@ export const content: Record<Lang, SiteContent> = {
           titleLang: "tr",
           description:
             "An iOS app bringing together prayer times, supplications, Quran, and a dhikr counter. Published on the App Store; ad-supported and completely free.",
-          tags: ["React Native", "Expo", "TypeScript"],
+          tags: ["Expo", "React Native", "TypeScript", "AdMob"],
           image: "/projects/insirah.png",
           demo: "https://apps.apple.com/app/id6790176500",
           demoLabel: "App Store",
@@ -521,7 +532,7 @@ export const content: Record<Lang, SiteContent> = {
           title: "Gezio",
           description:
             "A personalized Turkey travel planner featuring custom route planning and interactive map integration. The web version is complete; a mobile version is in development.",
-          tags: ["React", "TypeScript", "Supabase", "Leaflet"],
+          tags: ["React", "Vite", "Supabase", "Leaflet", "OSRM"],
           image: "/projects/gezio.png",
           demo: "https://gezio-delta.vercel.app",
           status: "Live",
@@ -530,8 +541,8 @@ export const content: Record<Lang, SiteContent> = {
           index: "05",
           title: "FarmaIQ",
           description:
-            "An NLP project detecting adverse drug reactions from Turkish social media data. A BERTurk model was fine-tuned for classification.",
-          tags: ["Python", "BERTurk", "NLP", "Fine-tuning"],
+            "Adverse drug reaction detection in Turkish user reviews. Collected and labeled 476 reviews covering 25 drugs from forums, social media and a survey; fine-tuned BERTurk to 95% accuracy and 0.95 macro F1 (TF-IDF + logistic regression baseline: 76%). Served the model as a REST API with FastAPI and built a React interface.",
+          tags: ["Python", "PyTorch", "BERTurk", "FastAPI", "React"],
           github: "https://github.com/efeturkol/farmaiq",
           status: "Completed",
         },
@@ -539,7 +550,7 @@ export const content: Record<Lang, SiteContent> = {
           index: "06",
           title: "Portfolio",
           description:
-            "The site you're currently on. A personal portfolio built with Next.js — bilingual (TR/EN), featuring a Three.js particle background and GSAP animations. Deployed on Vercel with SEO, security headers, and accessibility in mind.",
+            "The site you're currently on. A personal portfolio built with Next.js — bilingual (TR/EN), featuring WebGL project cards with Three.js and GSAP animations. Deployed on Vercel with SEO, security headers, and accessibility in mind.",
           tags: ["Next.js", "TypeScript", "Three.js", "GSAP"],
           github: "https://github.com/efeturkol/portfolio",
           status: "Live",
@@ -593,18 +604,12 @@ export const content: Record<Lang, SiteContent> = {
       id: "skills",
       label: "05 — Skills",
       groups: [
-        { category: "Languages", items: ["Python", "Java", "Kotlin", "TypeScript"] },
-        { category: "AI / LLM", items: ["RAG", "scikit-learn"] },
-        {
-          category: "Frontend",
-          items: ["JavaScript", "React", "HTML", "CSS", "React Native / Expo"],
-        },
-        { category: "Backend", items: ["Node.js", "REST API"] },
-        { category: "Database", items: ["PostgreSQL", "Supabase"] },
-        {
-          category: "Tools",
-          items: ["Git", "Vercel", "Microsoft Azure"],
-        },
+        { category: "Programming", items: ["Python", "SQL", "TypeScript", "JavaScript", "Java"] },
+        { category: "AI / LLM", items: ["RAG", "LLM Integration", "Embeddings & Retrieval", "Fine-tuning"] },
+        { category: "Data & Machine Learning", items: ["pandas", "scikit-learn", "Time Series Forecasting"] },
+        { category: "Web & Backend", items: ["FastAPI", "Node.js", "REST APIs", "React", "PostgreSQL"] },
+        { category: "Mobile", items: ["React Native / Expo"] },
+        { category: "Tools", items: ["Git", "Supabase", "Vercel"] },
       ],
     },
     contact: {
@@ -617,6 +622,6 @@ export const content: Record<Lang, SiteContent> = {
       copyHint: "Click to copy",
       copied: "copied ✓",
     },
-    ogTagline: "Working on backend development and AI/LLM systems.",
+    ogTagline: "Building AI, RAG/LLM and data systems.",
   },
 };

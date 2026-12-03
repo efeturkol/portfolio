@@ -85,14 +85,15 @@ function jsonLd(lang: Lang) {
         "@type": "Person",
         "@id": personId,
         name: "Mahmut Efe Türkol",
-        jobTitle: "Jr. Backend Developer",
+        jobTitle: tr ? "Yazılım Mühendisi" : "Software Engineer",
+        worksFor: { "@type": "Organization", name: "Finrix" },
         url: siteUrl,
         email: "mailto:mahmutefeturkol@hotmail.com",
         alumniOf: [
           { "@type": "CollegeOrUniversity", name: "Marmara Üniversitesi" },
           { "@type": "CollegeOrUniversity", name: "İnönü Üniversitesi" },
         ],
-        knowsAbout: ["Backend Development", "AI", "LLM", "RAG", "Web Design", "Next.js", "SEO"],
+        knowsAbout: ["Software Engineering", "AI", "LLM", "RAG", "Machine Learning", "Data Analysis", "Backend Development", "Web Design"],
         sameAs: ["https://github.com/efeturkol", "https://linkedin.com/in/efeturkol"],
       },
       {
