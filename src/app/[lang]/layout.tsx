@@ -44,7 +44,7 @@ export async function generateMetadata({
   // "/" Türkçe sayfaya rewrite edilir; /tr yerine kök adres kanonik kabul edilir
   const path = lang === "tr" ? "/" : "/en";
   const ogImage = {
-    url: `/og-${lang}.png`,
+    url: `/og-${lang}.png?v=2`,
     width: 1200,
     height: 630,
     alt: meta.title,
