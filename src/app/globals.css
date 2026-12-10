@@ -114,12 +114,12 @@ html:not(.js) #intro { display: none; }
 .loop.l2 svg { display: block; transform: scaleX(-1) rotate(12deg); }
 .headline {
   position: relative; z-index: 2; margin: 0; font-family: var(--f-head); font-weight: 800; text-transform: uppercase;
-  font-size: clamp(48px, min(11.5vw, 15.5svh), 200px); line-height: 1.04; /* ekrana sığsın, alttaki yazı da görünsün */ letter-spacing: -0.035em; color: var(--acc); /* Ü noktaları üst satıra değmesin */
+  font-size: clamp(48px, min(11.5vw, 14svh), 200px); line-height: 1.04; /* ekrana sığsın, alttaki yazı da görünsün */ letter-spacing: -0.035em; color: var(--acc); /* Ü noktaları üst satıra değmesin */
 }
 .headline .ln { display: block; overflow: hidden; padding-top: 0.12em; margin-top: -0.12em; }
 .headline .ln > span { display: inline-block; }
 .role { position: relative; z-index: 2; margin: clamp(22px, 3vw, 34px) 0 0; font-family: var(--f-head); font-weight: 600; font-size: clamp(16px, 1.6vw, 20px); color: var(--acc); }
-.hero-sub { position: relative; z-index: 2; margin: 10px 0 0; font-size: clamp(16px, 1.6vw, 19px); max-width: 48ch; color: var(--wine); }
+.hero-sub { position: relative; z-index: 2; margin: 10px 0 0; font-size: clamp(16px, 1.6vw, 19px); max-width: 70ch; text-wrap: balance; color: var(--wine); }
 .hero-cta { position: relative; z-index: 2; display: flex; gap: 10px; margin-top: 24px; flex-wrap: wrap; justify-content: center; }
 .pill {
   display: inline-flex; align-items: center; gap: 8px; padding: 13px 22px; border-radius: 999px;
