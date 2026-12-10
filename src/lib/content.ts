@@ -106,7 +106,7 @@ export const content: Record<Lang, SiteContent> = {
     meta: {
       title: "Mahmut Efe Türkol — Yazılım Mühendisi | Yapay Zekâ & Veri Sistemleri",
       description:
-        "Marmara Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim ve Finrix'te yazılım mühendisi stajyeriyim. Yapay zekâ, RAG/LLM ve veri sistemleri geliştiriyor, freelance olarak kurumsal web siteleri tasarlıyorum.",
+        "Marmara Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim. Finrix'te yazılım mühendisi stajyeri olarak çalışıyor, RAG tabanlı sistemler ve LLM entegrasyonu üzerine projeler geliştiriyorum. İstanbul'da backend ve yapay zekâ alanında yeni mezun fırsatları arıyorum.",
       keywords: [
         "Freelance Web Tasarım",
         "Web Sitesi Yaptırma",
@@ -160,7 +160,7 @@ export const content: Record<Lang, SiteContent> = {
       id: "hakkimda",
       label: "01 — Hakkımda",
       lines: ["Yapay zekâ ve", "veri sistemleri", "geliştiriyorum."],
-      body: "Marmara Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim ve şu anda Finrix'te Yazılım Mühendisi Stajyeri olarak çalışıyorum. Python ile veri analizi, satış tahminleme ve RAG/LLM sistemleri geliştiriyorum; veri toplama ve etiketlemeden model fine-tuning'e, modeli REST API olarak sunmaya kadar uçtan uca çalışıyorum. Üniversitede IEEE İnönü'de ve Google Developer Student Clubs'ta başkan yardımcılığı yaptım.",
+      body: "Marmara Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim. Finrix'te yazılım mühendisi stajyeri olarak çalışıyor, RAG tabanlı sistemler ve LLM entegrasyonu üzerine projeler geliştiriyorum. Python ile veri toplama ve etiketlemeden model fine-tuning'e, modeli REST API olarak sunmaya kadar uçtan uca çalışıyorum. Üniversitede IEEE İnönü'de ve Google Developer Student Clubs'ta başkan yardımcılığı yaptım. Şu anda İstanbul'da backend ve yapay zekâ alanında yeni mezun fırsatları arıyorum.",
     },
     timeline: {
       id: "deneyim",
@@ -356,13 +356,13 @@ export const content: Record<Lang, SiteContent> = {
       copyHint: "Kopyalamak için tıklayın",
       copied: "kopyalandı ✓",
     },
-    ogTagline: "Yapay zekâ, RAG/LLM ve veri sistemleri geliştiriyorum.",
+    ogTagline: "RAG tabanlı sistemler ve LLM entegrasyonu üzerine projeler geliştiriyorum.",
   },
   en: {
     meta: {
       title: "Mahmut Efe Türkol — Software Engineer | AI & Data Systems",
       description:
-        "Final-year Computer Engineering student at Marmara University and Software Engineer Intern at Finrix. I build AI, RAG/LLM and data systems and design corporate websites as a freelancer.",
+        "Final-year Computer Engineering student at Marmara University. I work as a Software Engineer Intern at Finrix and build projects around RAG-based systems and LLM integration. Looking for new-grad opportunities in backend and AI in Istanbul.",
       keywords: [
         "Freelance Web Developer",
         "Freelance Web Design",
@@ -414,7 +414,7 @@ export const content: Record<Lang, SiteContent> = {
       id: "about",
       label: "01 — About",
       lines: ["I build AI", "and data", "systems."],
-      body: "I'm a final-year Computer Engineering student at Marmara University, currently working as a Software Engineer Intern at Finrix. I build data analysis, sales forecasting and RAG/LLM systems in Python, working end to end: from collecting and labeling data and fine-tuning models to serving them through REST APIs. At university, I served as Co-Lead at IEEE İnönü and Google Developer Student Clubs.",
+      body: "I'm a final-year Computer Engineering student at Marmara University. I work as a Software Engineer Intern at Finrix and build projects around RAG-based systems and LLM integration. I work end to end in Python: from collecting and labeling data and fine-tuning models to serving them through REST APIs. At university, I served as Co-Lead at IEEE İnönü and Google Developer Student Clubs. I'm currently looking for new-grad opportunities in backend and AI in Istanbul.",
     },
     timeline: {
       id: "experience",
@@ -611,6 +611,6 @@ export const content: Record<Lang, SiteContent> = {
       copyHint: "Click to copy",
       copied: "copied ✓",
     },
-    ogTagline: "Building AI, RAG/LLM and data systems.",
+    ogTagline: "Building projects around RAG-based systems and LLM integration.",
   },
 };

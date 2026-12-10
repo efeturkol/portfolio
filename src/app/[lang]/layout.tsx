@@ -43,6 +43,12 @@ export async function generateMetadata({
   const meta = content[lang].meta;
   // "/" Türkçe sayfaya rewrite edilir; /tr yerine kök adres kanonik kabul edilir
   const path = lang === "tr" ? "/" : "/en";
+  const ogImage = {
+    url: `/og-${lang}.png`,
+    width: 1200,
+    height: 630,
+    alt: meta.title,
+  };
 
   return {
     metadataBase: new URL(siteUrl),
@@ -63,11 +69,13 @@ export async function generateMetadata({
       siteName: "Mahmut Efe Türkol",
       locale: meta.ogLocale,
       type: "website",
+      images: [ogImage],
     },
     twitter: {
       card: "summary_large_image",
       title: meta.title,
       description: meta.description,
+      images: [ogImage],
     },
   };
 }
