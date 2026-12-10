@@ -106,7 +106,7 @@ export const content: Record<Lang, SiteContent> = {
     meta: {
       title: "Mahmut Efe Türkol — Yazılım Mühendisi | Yapay Zekâ & Veri Sistemleri",
       description:
-        "Marmara Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim. Finrix'te yazılım mühendisi stajyeri olarak çalışıyor, RAG tabanlı sistemler ve LLM entegrasyonu üzerine projeler geliştiriyorum. İstanbul'da backend ve yapay zekâ alanında yeni mezun fırsatları arıyorum.",
+        "Marmara Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim. Finrix'te yazılım stajyeri olarak çalışıyor, RAG tabanlı sistemler ve LLM entegrasyonu üzerine projeler geliştiriyorum. İstanbul'da backend ve yapay zekâ alanında yeni mezun fırsatları arıyorum.",
       keywords: [
         "Freelance Web Tasarım",
         "Web Sitesi Yaptırma",
@@ -147,7 +147,7 @@ export const content: Record<Lang, SiteContent> = {
       id: "ana-sayfa",
       status: "Staj & İş Tekliflerine Açığım",
       role: "Yazılım Mühendisi · Yapay Zekâ & Veri Sistemleri",
-      bio: "Marmara Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim. Finrix'te yazılım mühendisi stajyeri olarak çalışıyor, RAG tabanlı sistemler ve LLM entegrasyonu üzerine projeler geliştiriyorum. İstanbul'da backend ve yapay zekâ alanında yeni mezun fırsatları arıyorum.",
+      bio: "Marmara Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim. Finrix'te yazılım stajyeri olarak çalışıyor, RAG tabanlı sistemler ve LLM entegrasyonu üzerine projeler geliştiriyorum. İstanbul'da backend ve yapay zekâ alanında yeni mezun fırsatları arıyorum.",
       cvHref: "/cv.pdf",
       cvLabel: "CV İndir",
       projectsLabel: "Projelerimi İnceleyin",
@@ -160,7 +160,7 @@ export const content: Record<Lang, SiteContent> = {
       id: "hakkimda",
       label: "01 — Hakkımda",
       lines: ["Yapay zekâ ve", "veri sistemleri", "geliştiriyorum."],
-      body: "Marmara Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim. Finrix'te yazılım mühendisi stajyeri olarak çalışıyor, RAG tabanlı sistemler ve LLM entegrasyonu üzerine projeler geliştiriyorum. Python ile veri toplama ve etiketlemeden model fine-tuning'e, modeli REST API olarak sunmaya kadar uçtan uca çalışıyorum. Üniversitede IEEE İnönü'de ve Google Developer Student Clubs'ta başkan yardımcılığı yaptım. Şu anda İstanbul'da backend ve yapay zekâ alanında yeni mezun fırsatları arıyorum.",
+      body: "Marmara Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim. Finrix'te yazılım stajyeri olarak çalışıyor, RAG tabanlı sistemler ve LLM entegrasyonu üzerine projeler geliştiriyorum. Python ile veri toplama ve etiketlemeden model fine-tuning'e, modeli REST API olarak sunmaya kadar uçtan uca çalışıyorum. Üniversitede IEEE İnönü'de ve Google Developer Student Clubs'ta başkan yardımcılığı yaptım. Şu anda İstanbul'da backend ve yapay zekâ alanında yeni mezun fırsatları arıyorum.",
     },
     timeline: {
       id: "deneyim",
@@ -168,7 +168,7 @@ export const content: Record<Lang, SiteContent> = {
       entries: [
         {
           year: "Eylül 2026 — Devam Ediyor",
-          title: "Finrix — Yazılım Mühendisi Stajyeri",
+          title: "Finrix — Yazılım Stajyeri",
           description:
             "Boğaziçi Üniversitesi Teknopark'ta, Marmara İş Yeri Eğitimi kapsamında. Walmart M5 veri setinde özel günlerin satışa etkisini Python ile analiz edip perakende yapay zekâ Ar-Ge projesi için tahminleme ve fizibilite raporları hazırladım. BIST30 hisselerinde yatırım stratejilerini backtest ettim, LLM tabanlı çok ajanlı bir finans asistanını test ettim ve TÜBİTAK proje raporlarına katkı sağladım.",
         },
@@ -362,7 +362,7 @@ export const content: Record<Lang, SiteContent> = {
     meta: {
       title: "Mahmut Efe Türkol — Software Engineer | AI & Data Systems",
       description:
-        "Final-year Computer Engineering student at Marmara University. I work as a Software Engineer Intern at Finrix and build projects around RAG-based systems and LLM integration. Looking for new-grad opportunities in backend and AI in Istanbul.",
+        "Final-year Computer Engineering student at Marmara University. I work as a Software Intern at Finrix and build projects around RAG-based systems and LLM integration. Looking for new-grad opportunities in backend and AI in Istanbul.",
       keywords: [
         "Freelance Web Developer",
         "Freelance Web Design",
@@ -401,7 +401,7 @@ export const content: Record<Lang, SiteContent> = {
       id: "home",
       status: "Open to Internship & Job Offers",
       role: "Software Engineer · AI & Data Systems",
-      bio: "Final-year Computer Engineering student at Marmara University. I work as a Software Engineer Intern at Finrix and build projects around RAG-based systems and LLM integration. Looking for new-grad opportunities in backend and AI in Istanbul.",
+      bio: "Final-year Computer Engineering student at Marmara University. I work as a Software Intern at Finrix and build projects around RAG-based systems and LLM integration. Looking for new-grad opportunities in backend and AI in Istanbul.",
       cvHref: "/cv-en.pdf",
       cvLabel: "Download CV",
       projectsLabel: "View My Projects",
@@ -414,7 +414,7 @@ export const content: Record<Lang, SiteContent> = {
       id: "about",
       label: "01 — About",
       lines: ["I build AI", "and data", "systems."],
-      body: "I'm a final-year Computer Engineering student at Marmara University. I work as a Software Engineer Intern at Finrix and build projects around RAG-based systems and LLM integration. I work end to end in Python: from collecting and labeling data and fine-tuning models to serving them through REST APIs. At university, I served as Co-Lead at IEEE İnönü and Google Developer Student Clubs. I'm currently looking for new-grad opportunities in backend and AI in Istanbul.",
+      body: "I'm a final-year Computer Engineering student at Marmara University. I work as a Software Intern at Finrix and build projects around RAG-based systems and LLM integration. I work end to end in Python: from collecting and labeling data and fine-tuning models to serving them through REST APIs. At university, I served as Co-Lead at IEEE İnönü and Google Developer Student Clubs. I'm currently looking for new-grad opportunities in backend and AI in Istanbul.",
     },
     timeline: {
       id: "experience",
@@ -422,7 +422,7 @@ export const content: Record<Lang, SiteContent> = {
       entries: [
         {
           year: "September 2026 — Present",
-          title: "Finrix — Software Engineer Intern",
+          title: "Finrix — Software Intern",
           description:
             "At Boğaziçi University Technopark, under Marmara University's Workplace Training program. Analyzed the effect of special days on sales in the Walmart M5 dataset with Python and prepared forecasting and feasibility reports for a retail AI R&D project. Backtested investment strategies on BIST30 stocks, tested an LLM-based multi-agent finance assistant, and contributed to TÜBİTAK project reports.",
         },
