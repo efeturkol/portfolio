@@ -45,7 +45,6 @@ type SiteContent = {
     contactHref: string;
     scroll: string;
   };
-  stats: { value: number; label: string; lang?: string }[];
   about: {
     id: string;
     label: string;
@@ -107,7 +106,7 @@ export const content: Record<Lang, SiteContent> = {
     meta: {
       title: "Mahmut Efe Türkol — Yazılım Mühendisi | Yapay Zekâ & Veri Sistemleri",
       description:
-        "Marmara Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisi ve Finrix'te Yazılım Mühendisi Stajyeriyim. Yapay zekâ, RAG/LLM ve veri sistemleri geliştiriyor, freelance olarak kurumsal web siteleri tasarlıyorum.",
+        "Marmara Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim ve Finrix'te yazılım mühendisi stajyeriyim. Yapay zekâ, RAG/LLM ve veri sistemleri geliştiriyor, freelance olarak kurumsal web siteleri tasarlıyorum.",
       keywords: [
         "Freelance Web Tasarım",
         "Web Sitesi Yaptırma",
@@ -148,25 +147,20 @@ export const content: Record<Lang, SiteContent> = {
       id: "ana-sayfa",
       status: "Staj & İş Tekliflerine Açığım",
       role: "Yazılım Mühendisi · Yapay Zekâ & Veri Sistemleri",
-      bio: "Marmara Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisi ve Finrix'te Yazılım Mühendisi Stajyeriyim. Yapay zekâ, RAG/LLM ve veri sistemleri geliştiriyorum.",
+      bio: "Marmara Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim ve Finrix'te yazılım mühendisi stajyeriyim. Yapay zekâ, RAG/LLM ve veri sistemleri geliştiriyorum.",
       cvHref: "/cv.pdf",
       cvLabel: "CV İndir",
-      projectsLabel: "Projelerimi Gör",
+      projectsLabel: "Projelerimi İnceleyin",
       projectsHref: "#projeler",
-      contactLabel: "İletişime Geç →",
+      contactLabel: "İletişime Geçin →",
       contactHref: "#iletisim",
-      scroll: "Kaydır",
+      scroll: "Kaydırın",
     },
-    stats: [
-      { value: 6, label: "Proje" },
-      { value: 15, label: "Teknoloji" },
-      { value: 10, label: "GitHub Repo", lang: "en" },
-    ],
     about: {
       id: "hakkimda",
       label: "01 — Hakkımda",
       lines: ["Yapay zekâ ve", "veri sistemleri", "geliştiriyorum."],
-      body: "Marmara Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim ve şu anda Finrix'te Yazılım Mühendisi Stajyeri olarak çalışıyorum. Python ile veri analizi, satış tahminleme ve RAG/LLM sistemleri geliştiriyorum; veri toplama ve etiketlemeden model fine-tuning'e, modeli REST API olarak sunmaya kadar uçtan uca çalışıyorum. Üniversite boyunca IEEE ve Google Developer Student Clubs topluluklarının yönetiminde aktif rol aldım. Yapay zekâyı gerçek ürünlere entegre eden, ölçeklenebilir ve güvenilir yazılımlar geliştirmek istiyorum.",
+      body: "Marmara Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim ve şu anda Finrix'te Yazılım Mühendisi Stajyeri olarak çalışıyorum. Python ile veri analizi, satış tahminleme ve RAG/LLM sistemleri geliştiriyorum; veri toplama ve etiketlemeden model fine-tuning'e, modeli REST API olarak sunmaya kadar uçtan uca çalışıyorum. Üniversitede IEEE İnönü'de ve Google Developer Student Clubs'ta başkan yardımcılığı yaptım.",
     },
     timeline: {
       id: "deneyim",
@@ -176,7 +170,7 @@ export const content: Record<Lang, SiteContent> = {
           year: "Eylül 2026 — Devam Ediyor",
           title: "Finrix — Yazılım Mühendisi Stajyeri",
           description:
-            "Boğaziçi Üniversitesi Teknopark'ta, Marmara İş Yeri Eğitimi kapsamında. Walmart M5 veri setinde özel günlerin satışa etkisini Python ile analiz edip perakende yapay zekâ Ar-Ge projesi için tahminleme ve fizibilite raporları hazırladım. BIST30 hisselerinde yatırım stratejilerini backtest ettim, çok ajanlı finans asistanı FinrixLLM'i test ettim ve TÜBİTAK 1507 başvurusuna katkı sağladım.",
+            "Boğaziçi Üniversitesi Teknopark'ta, Marmara İş Yeri Eğitimi kapsamında. Walmart M5 veri setinde özel günlerin satışa etkisini Python ile analiz edip perakende yapay zekâ Ar-Ge projesi için tahminleme ve fizibilite raporları hazırladım. BIST30 hisselerinde yatırım stratejilerini backtest ettim, LLM tabanlı çok ajanlı bir finans asistanını test ettim ve TÜBİTAK proje raporlarına katkı sağladım.",
         },
         {
           year: "Eylül 2026 — Devam Ediyor",
@@ -224,40 +218,40 @@ export const content: Record<Lang, SiteContent> = {
     projects: {
       id: "projeler",
       label: "03 — Projeler",
-      hint: "Kaydırmaya devam et",
+      hint: "Kaydırmaya devam edin",
       heading: "Projeler",
       demoDefault: "Canlı Demo",
-      closedLabel: "Kod paylaşıma kapalı",
+      closedLabel: "Kaynak kod özel",
       allGithub: "Tümü GitHub'da",
       items: [
         {
-          index: "07",
-          title: "Çevrim Dışı RAG Savunması",
+          index: "01",
+          title: "Prompt Injection Savunması",
           description:
-            "Bitirme projem: çevrim dışı RAG sistemlerinde belgelere gömülü zararlı yönlendirmelere (prompt injection) karşı hafif bir savunma yöntemi ve bunun için bir Türkçe veri seti geliştiriyoruz. 2 kişilik ekip.",
+            "Bitirme projem: çevrim dışı çalışan RAG sistemlerinde, belgelere gizlenmiş zararlı talimatlara (prompt injection) karşı hafif bir savunma yöntemi ve bunu ölçmek için bir Türkçe veri seti geliştiriyoruz. 2 kişilik ekip.",
           tags: ["Python", "RAG", "LLM Güvenliği"],
           status: "Bitirme Projesi · Devam Ediyor",
         },
         {
-          index: "01",
+          index: "02",
           title: "BDDK RAG Sistemi",
           description:
-            "Microsoft Türkiye AI Innovators Internship Program kapsamında geliştirdiğim, tamamen çevrim dışı BDDK & KVKK mevzuat soru-cevap asistanı. 16 regülasyon dokümanı üzerinde Phi-3.5 Mini (Microsoft Foundry Local), PostgreSQL ve bu proje için fine-tune edilmiş özel bir embedding modeliyle çalışan RAG sistemi; her yanıtı dayandığı belge ve benzerlik skoruyla birlikte gösterir. FastAPI + React.",
+            "Microsoft Türkiye AI Innovators Internship Program kapsamında geliştirdiğim, tamamen çevrim dışı çalışan BDDK & KVKK mevzuat asistanı. 16 regülasyon dokümanı üzerindeki soruları yanıtlar ve her yanıtı dayandığı belge ve benzerlik skoruyla birlikte gösterir. Phi-3.5 Mini (Microsoft Foundry Local), PostgreSQL ve bu proje için fine-tune ettiğim bir embedding modeli üzerine kurulu; arayüz FastAPI + React.",
           tags: ["Python", "RAG", "LLM", "PostgreSQL", "FastAPI"],
           image: "/projects/rag.png",
           github: "https://github.com/efeturkol/bddk-rag-assistant",
           status: "Tamamlandı",
         },
         {
-          index: "02",
+          index: "03",
           title: "Pan-Kanser Sınıflandırma",
           description:
-            "801 örnek, 20.531 gen ve 5 kanser türü içeren pan-kanser RNA-Seq verisi üzerinde Random Forest modeli. SHAP ile açıklanabilirlik analizi; model ~%99,4 doğruluğa ulaştı.",
+            "Herkese açık pan-kanser RNA-Seq veri setinde (801 örnek, 20.531 gen, 5 kanser türü) Random Forest ile sınıflandırma. Asıl odak açıklanabilirlik: SHAP ile her kanser türünü ayırt eden genleri belirleyip modelin kararlarını yorumladım.",
           tags: ["Python", "scikit-learn", "Random Forest", "SHAP"],
-          status: "Akademik Araştırma",
+          status: "Tamamlandı",
         },
         {
-          index: "03",
+          index: "04",
           title: "İnşirah",
           description:
             "Namaz vakitleri, dualar, Kur'an ve tesbih özelliklerini bir araya getiren iOS uygulaması. App Store'da yayında; reklam destekli ve tamamen ücretsiz.",
@@ -268,17 +262,17 @@ export const content: Record<Lang, SiteContent> = {
           status: "App Store'da Yayında",
         },
         {
-          index: "04",
+          index: "05",
           title: "Gezio",
           description:
-            "Kullanıcıya özel rota planlama ve interaktif harita entegrasyonu içeren kişiselleştirilmiş Türkiye seyahat planlayıcısı. Web sürümü tamamlandı; mobil uygulama olarak geliştirilmesi sürüyor.",
+            "Kişiye özel rota planlama ve interaktif harita içeren Türkiye seyahat planlayıcısı. Web sürümü tamamlandı; mobil uygulama olarak geliştirilmesi sürüyor.",
           tags: ["React", "Vite", "Supabase", "Leaflet", "OSRM"],
           image: "/projects/gezio.png",
           demo: "https://gezio-delta.vercel.app",
           status: "Yayında",
         },
         {
-          index: "05",
+          index: "06",
           title: "FarmaIQ",
           description:
             "Türkçe kullanıcı yorumlarında ilaç yan etkisi tespiti. Forum, sosyal medya ve anketten 25 ilaca ait 476 yorumu toplayıp etiketledim; BERTurk'ü fine-tune ederek %95 doğruluk ve 0,95 macro F1'e ulaştım (TF-IDF + Lojistik Regresyon baseline: %76). Modeli FastAPI ile REST API olarak sundum ve React arayüzü geliştirdim.",
@@ -287,7 +281,7 @@ export const content: Record<Lang, SiteContent> = {
           status: "Tamamlandı",
         },
         {
-          index: "06",
+          index: "07",
           title: "Portfolyo",
           description:
             "Üzerinde bulunduğunuz bu site. Next.js ile geliştirilmiş; iki dilli (TR/EN), Three.js ile WebGL proje kartları ve GSAP animasyonları içeren kişisel portfolyo. SEO, güvenlik başlıkları ve erişilebilirlik gözetilerek Vercel'de yayınlandı.",
@@ -301,10 +295,10 @@ export const content: Record<Lang, SiteContent> = {
       id: "web-siteleri",
       label: "04 — Web Siteleri",
       heading: "Web Siteleri",
-      lead: "İşletmeler, klinikler ve kişisel markalar için freelance olarak web siteleri tasarlayıp geliştiriyorum. Hızlı açılan, telefonda kusursuz görünen ve Google'da bulunabilen bir site mi istiyorsunuz? Tasarımdan yayına kadar her adımı üstleniyor, uygun fiyatlarla çalışıyorum. Bana ulaşın, sitenizi birlikte planlayalım.",
-      cta: "Teklif iste",
+      lead: "Yan proje olarak işletmeler, klinikler ve kişisel markalar için web siteleri tasarlayıp geliştiriyorum. Yayında olan işlerimden bazıları:",
+      cta: "Teklif İsteyin",
       mailSubject: "Web sitesi için teklif",
-      open: "Siteyi aç",
+      open: "Siteyi açın",
       items: [
         {
           name: "Seçkin Dandin",
@@ -356,10 +350,10 @@ export const content: Record<Lang, SiteContent> = {
       id: "iletisim",
       label: "06 — İletişim",
       lines: ["Bana", "Ulaşın"],
-      body: "Staj ve yeni başlayan seviyesindeki iş fırsatları hakkında konuşmak ya da sadece merhaba demek için bana e-posta gönderebilirsiniz. En kısa sürede dönüş yaparım.",
+      body: "Staj, yeni mezun ve junior pozisyonlar hakkında konuşmak ya da sadece merhaba demek için bana e-posta gönderebilirsiniz. En kısa sürede dönüş yaparım.",
       button: "E-posta Gönder",
       mailSubject: "Merhaba — Portfolyo üzerinden ulaşıyorum",
-      copyHint: "Kopyalamak için tıkla",
+      copyHint: "Kopyalamak için tıklayın",
       copied: "kopyalandı ✓",
     },
     ogTagline: "Yapay zekâ, RAG/LLM ve veri sistemleri geliştiriyorum.",
@@ -416,16 +410,11 @@ export const content: Record<Lang, SiteContent> = {
       contactHref: "#contact",
       scroll: "Scroll",
     },
-    stats: [
-      { value: 6, label: "Projects" },
-      { value: 15, label: "Technologies" },
-      { value: 10, label: "GitHub Repos" },
-    ],
     about: {
       id: "about",
       label: "01 — About",
       lines: ["I build AI", "and data", "systems."],
-      body: "I'm a final-year Computer Engineering student at Marmara University, currently working as a Software Engineer Intern at Finrix. I build data analysis, sales forecasting and RAG/LLM systems in Python, working end to end: from collecting and labeling data and fine-tuning models to serving them through REST APIs. Throughout university, I took an active role in leading the IEEE and Google Developer Student Clubs communities. I want to build scalable, reliable software that brings AI into real products.",
+      body: "I'm a final-year Computer Engineering student at Marmara University, currently working as a Software Engineer Intern at Finrix. I build data analysis, sales forecasting and RAG/LLM systems in Python, working end to end: from collecting and labeling data and fine-tuning models to serving them through REST APIs. At university, I served as Co-Lead at IEEE İnönü and Google Developer Student Clubs.",
     },
     timeline: {
       id: "experience",
@@ -435,7 +424,7 @@ export const content: Record<Lang, SiteContent> = {
           year: "September 2026 — Present",
           title: "Finrix — Software Engineer Intern",
           description:
-            "At Boğaziçi University Technopark, under Marmara University's Workplace Training program. Analyzed the effect of special days on sales in the Walmart M5 dataset with Python and prepared forecasting and feasibility reports for a retail AI R&D project. Backtested investment strategies on BIST30 stocks, tested the multi-agent finance assistant FinrixLLM, and contributed to a TÜBİTAK 1507 grant application.",
+            "At Boğaziçi University Technopark, under Marmara University's Workplace Training program. Analyzed the effect of special days on sales in the Walmart M5 dataset with Python and prepared forecasting and feasibility reports for a retail AI R&D project. Backtested investment strategies on BIST30 stocks, tested an LLM-based multi-agent finance assistant, and contributed to TÜBİTAK project reports.",
         },
         {
           year: "September 2026 — Present",
@@ -490,33 +479,33 @@ export const content: Record<Lang, SiteContent> = {
       allGithub: "All on GitHub",
       items: [
         {
-          index: "07",
-          title: "Offline RAG Defense",
+          index: "01",
+          title: "Prompt Injection Defense",
           description:
-            "My graduation project: a lightweight defense against malicious instructions embedded in documents (prompt injection) for offline RAG systems, along with a Turkish dataset to evaluate it. 2-person team.",
+            "My graduation project: a lightweight defense for offline RAG systems against malicious instructions hidden in documents (prompt injection), along with a Turkish dataset to measure it. 2-person team.",
           tags: ["Python", "RAG", "LLM Security"],
           status: "Graduation Project · Ongoing",
         },
         {
-          index: "01",
+          index: "02",
           title: "BDDK RAG System",
           description:
-            "Fully offline BDDK & KVKK regulatory Q&A assistant built during Microsoft Türkiye's AI Innovators Internship Program. A RAG system over 16 regulation documents running on Phi-3.5 Mini (Microsoft Foundry Local), PostgreSQL and a custom embedding model fine-tuned for this project; every answer is shown with its source document and similarity score. FastAPI + React.",
+            "A fully offline BDDK & KVKK regulatory assistant built during Microsoft Türkiye's AI Innovators Internship Program. It answers questions over 16 regulation documents and shows every answer with its source document and similarity score. Built on Phi-3.5 Mini (Microsoft Foundry Local), PostgreSQL and an embedding model I fine-tuned for this project; the interface is FastAPI + React.",
           tags: ["Python", "RAG", "LLM", "PostgreSQL", "FastAPI"],
           image: "/projects/rag.png",
           github: "https://github.com/efeturkol/bddk-rag-assistant",
           status: "Completed",
         },
         {
-          index: "02",
+          index: "03",
           title: "Pan-Cancer Classification",
           description:
-            "A Random Forest classifier built on a pan-cancer RNA-Seq dataset with 801 samples, 20,531 genes, and 5 cancer types. SHAP-based explainability added; the model achieved ~99.4% accuracy.",
+            "Random Forest classification on a public pan-cancer RNA-Seq dataset (801 samples, 20,531 genes, 5 cancer types). The focus is explainability: using SHAP, I identified the genes that distinguish each cancer type and interpreted the model's decisions.",
           tags: ["Python", "scikit-learn", "Random Forest", "SHAP"],
-          status: "Academic Research",
+          status: "Completed",
         },
         {
-          index: "03",
+          index: "04",
           title: "İnşirah",
           titleLang: "tr",
           description:
@@ -528,17 +517,17 @@ export const content: Record<Lang, SiteContent> = {
           status: "Live on the App Store",
         },
         {
-          index: "04",
+          index: "05",
           title: "Gezio",
           description:
-            "A personalized Turkey travel planner featuring custom route planning and interactive map integration. The web version is complete; a mobile version is in development.",
+            "A Türkiye travel planner with personalized route planning and an interactive map. The web version is complete; a mobile version is in development.",
           tags: ["React", "Vite", "Supabase", "Leaflet", "OSRM"],
           image: "/projects/gezio.png",
           demo: "https://gezio-delta.vercel.app",
           status: "Live",
         },
         {
-          index: "05",
+          index: "06",
           title: "FarmaIQ",
           description:
             "Adverse drug reaction detection in Turkish user reviews. Collected and labeled 476 reviews covering 25 drugs from forums, social media and a survey; fine-tuned BERTurk to 95% accuracy and 0.95 macro F1 (TF-IDF + logistic regression baseline: 76%). Served the model as a REST API with FastAPI and built a React interface.",
@@ -547,7 +536,7 @@ export const content: Record<Lang, SiteContent> = {
           status: "Completed",
         },
         {
-          index: "06",
+          index: "07",
           title: "Portfolio",
           description:
             "The site you're currently on. A personal portfolio built with Next.js — bilingual (TR/EN), featuring WebGL project cards with Three.js and GSAP animations. Deployed on Vercel with SEO, security headers, and accessibility in mind.",
@@ -561,7 +550,7 @@ export const content: Record<Lang, SiteContent> = {
       id: "websites",
       label: "04 — Websites",
       heading: "Websites",
-      lead: "I design and build websites for businesses, clinics and personal brands as a freelancer. Looking for a site that loads fast, looks flawless on phones and can be found on Google? I handle every step from design to launch, at affordable prices. Get in touch and let's plan your site together.",
+      lead: "As a side project, I design and build websites for businesses, clinics and personal brands. Here are some of my live projects:",
       cta: "Request a quote",
       mailSubject: "Website quote request",
       open: "Visit site",
